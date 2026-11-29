@@ -1,23 +1,23 @@
 {
-  "currency": 832900,
-  "tick": 37132,
+  "currency": 834500,
+  "tick": 37157,
   "mutation_stats": {
-    "attempted": 37132,
-    "success": 15445
+    "attempted": 37157,
+    "success": 15455
   },
   "recent_events": [
-    "MUTATED: 'Blessed Blade of Embers' evolved to generation 13.",
-    "STABLE: 'Mortal Blade of Whispers' did not mutate this tick.",
-    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "STABLE: 'Mortal Blade of Whispers' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Might' did not mutate this tick.",
-    "MUTATED: 'Phantom Relic of Echoes' evolved to generation 29.",
-    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 8.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 3.",
-    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick."
+    "STABLE: 'Phantom Relic of Echoes' did not mutate this tick.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "STABLE: 'Shattered Sigil of the Deep' did not mutate this tick.",
+    "MUTATED: 'Phantom Relic of Echoes' evolved to generation 30.",
+    "REPLACED WITH: 'Cursed Rapier of Iron' (b4ce857f-48a5-4fd3-bf83-b09be18bfe46)",
+    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 6.",
+    "MUTATED: 'Shattered Sigil of the Deep' evolved to generation 21.",
+    "MUTATED: 'Cursed Rapier of Iron' evolved to generation 2.",
+    "STABLE: 'Cursed Rapier of Iron' did not mutate this tick."
   ],
-  "created": 454,
-  "avg_lifespan": 35.51801801801803,
-  "archived": 444
+  "created": 455,
+  "avg_lifespan": 35.505617977528104,
+  "archived": 445
 }
