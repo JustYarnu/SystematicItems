@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37182
+37207
 
 ## Oldest Item
 Mundane Edge of Echoes
@@ -11,22 +11,22 @@ Mundane Edge of Echoes
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 2.01
-- Average Volatility: 0.37
-- Average Durability: 71.9
+- Average Volatility: 0.38
+- Average Durability: 69.15
 
 ## Dominant Factions
 - Stability: 0.6
+- Order: 0.4
 - Restoration: 0.4
-- Order: 0.3
 
 ## Extremes
-- Most Stable Item: Mundane Edge of Echoes
+- Most Stable Item: Mortal Blade of Judgement
 - Most Volatile Item: Glowing Sigil of Mirage
 
 ## Recent Events
-- MUTATED: 'Shattered Sigil of the Deep' evolved to generation 22.
-- MUTATED: 'Glacial Spear of Might' evolved to generation 6.
-- STABLE: 'Cursed Rapier of Iron' did not mutate this tick.
+- STABLE: 'Glacial Spear of Might' did not mutate this tick.
+- STABLE: 'Mortal Blade of Judgement' did not mutate this tick.
+- MUTATED: 'Cursed Rapier of Iron' evolved to generation 4.
 
 ## Lifecycle Stats
 - Items Created: 455
@@ -40,8 +40,8 @@ Mundane Edge of Echoes
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37182
-- Successful Mutations: 15464
+- Mutations Attempted: 37207
+- Successful Mutations: 15475
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Mundane Edge of Echoes
 
 ## Economy
 - Total Currency: 834500
-- Currency per Tick (avg): 22.44
+- Currency per Tick (avg): 22.43
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)

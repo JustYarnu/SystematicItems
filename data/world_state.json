@@ -1,21 +1,21 @@
 {
   "currency": 834500,
-  "tick": 37182,
+  "tick": 37207,
   "mutation_stats": {
-    "attempted": 37182,
-    "success": 15464
+    "attempted": 37207,
+    "success": 15475
   },
   "recent_events": [
-    "MUTATED: 'Glacial Spear of Might' evolved to generation 5.",
-    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "STABLE: 'Blessed Blade of Embers' did not mutate this tick.",
+    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 9.",
+    "STABLE: 'Cursed Rapier of Iron' did not mutate this tick.",
+    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 10.",
+    "STABLE: 'Mundane Sigil of the Phoenix' did not mutate this tick.",
+    "STABLE: 'Mundane Sigil of the Phoenix' did not mutate this tick.",
     "STABLE: 'Glacial Spear of Might' did not mutate this tick.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 7.",
-    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
-    "STABLE: 'Blessed Blade of Embers' did not mutate this tick.",
-    "MUTATED: 'Shattered Sigil of the Deep' evolved to generation 22.",
-    "MUTATED: 'Glacial Spear of Might' evolved to generation 6.",
-    "STABLE: 'Cursed Rapier of Iron' did not mutate this tick."
+    "STABLE: 'Mundane Sigil of the Phoenix' did not mutate this tick.",
+    "STABLE: 'Glacial Spear of Might' did not mutate this tick.",
+    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
+    "MUTATED: 'Cursed Rapier of Iron' evolved to generation 4."
   ],
   "created": 455,
   "avg_lifespan": 35.505617977528104,

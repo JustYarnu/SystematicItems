@@ -2,7 +2,7 @@
   "id": "9f08b5f8-fd0a-42db-8a3f-7903d1e14f3b",
   "name": "Mortal Blade of Judgement",
   "type": "Sword",
-  "generation": 1,
+  "generation": 2,
   "damage": 30.0,
   "damage_type": [
     "Physical",
@@ -14,9 +14,9 @@
   "str_mod": 1.25,
   "dex_mod": 1.05,
   "rarity": 1,
-  "durability": 91.0,
-  "max_durability": 80.0,
-  "volatility": 0.19000000000000006,
+  "durability": 84.5,
+  "max_durability": 82.0,
+  "volatility": 0.21000000000000008,
   "resilience": 0.5,
   "worth": 100,
   "affinities": {}
