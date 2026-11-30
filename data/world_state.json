@@ -1,21 +1,21 @@
 {
   "currency": 834500,
-  "tick": 37207,
+  "tick": 37232,
   "mutation_stats": {
-    "attempted": 37207,
-    "success": 15475
+    "attempted": 37232,
+    "success": 15487
   },
   "recent_events": [
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 9.",
-    "STABLE: 'Cursed Rapier of Iron' did not mutate this tick.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 10.",
-    "STABLE: 'Mundane Sigil of the Phoenix' did not mutate this tick.",
-    "STABLE: 'Mundane Sigil of the Phoenix' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Might' did not mutate this tick.",
-    "STABLE: 'Mundane Sigil of the Phoenix' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Might' did not mutate this tick.",
+    "MUTATED: 'Mortal Blade of Whispers' evolved to generation 8.",
     "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "MUTATED: 'Cursed Rapier of Iron' evolved to generation 4."
+    "MUTATED: 'Shattered Sigil of the Deep' evolved to generation 26.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "MUTATED: 'Mundane Sigil of the Phoenix' evolved to generation 53.",
+    "STABLE: 'Glacial Spear of Might' did not mutate this tick.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "MUTATED: 'Mortal Blade of Judgement' evolved to generation 3.",
+    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick."
   ],
   "created": 455,
   "avg_lifespan": 35.505617977528104,
