@@ -2,7 +2,7 @@
   "id": "716713f7-60a6-4560-9a7c-ff63ebb1d792",
   "name": "Mortal Blade of Whispers",
   "type": "Sword",
-  "generation": 12,
+  "generation": 13,
   "damage": 21.5,
   "damage_type": [
     "Physical",
@@ -14,10 +14,12 @@
   "str_mod": 1.1500000000000001,
   "dex_mod": 1.3199999999999998,
   "rarity": 1,
-  "durability": 50.550000000000004,
+  "durability": 45.550000000000004,
   "max_durability": 99.0,
-  "volatility": 0.3000000000000002,
+  "volatility": 0.33000000000000024,
   "resilience": 0.55,
   "worth": 100,
-  "affinities": {}
+  "affinities": {
+    "Order": 0.1
+  }
 }

@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37307
+37332
 
 ## Oldest Item
 Phantom Relic of Embers
@@ -12,11 +12,11 @@ Phantom Relic of Embers
 - Active Items: 10
 - Average Rarity: 1.93
 - Average Volatility: 0.38
-- Average Durability: 69.21
+- Average Durability: 65.16
 
 ## Dominant Factions
+- Order: 0.5
 - Stability: 0.5
-- Order: 0.3
 - DEX: 0.1
 
 ## Extremes
@@ -24,9 +24,9 @@ Phantom Relic of Embers
 - Most Volatile Item: Glowing Sigil of Mirage
 
 ## Recent Events
-- MUTATED: 'Shattered Sigil of the Deep' evolved to generation 30.
-- MUTATED: 'Mortal Blade of Whispers' evolved to generation 12.
-- MUTATED: 'Glowing Sigil of Mirage' evolved to generation 16.
+- STABLE: 'Shattered Sigil of the Deep' did not mutate this tick.
+- STABLE: 'Shattered Sigil of the Deep' did not mutate this tick.
+- STABLE: 'Glacial Spear of Might' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 456
@@ -40,8 +40,8 @@ Phantom Relic of Embers
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37307
-- Successful Mutations: 15518
+- Mutations Attempted: 37332
+- Successful Mutations: 15527
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Phantom Relic of Embers
 
 ## Economy
 - Total Currency: 837400
-- Currency per Tick (avg): 22.45
+- Currency per Tick (avg): 22.43
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
