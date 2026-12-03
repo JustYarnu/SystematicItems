@@ -2,7 +2,7 @@
   "id": "c322daa2-aa74-4aa2-8378-b56e1553a7fb",
   "name": "Glacial Spear of Might",
   "type": "Polearm",
-  "generation": 10,
+  "generation": 11,
   "damage": 20.5,
   "damage_type": [
     "Physical",
@@ -14,10 +14,12 @@
   "str_mod": 1.4500000000000002,
   "dex_mod": 1.1,
   "rarity": 1,
-  "durability": 51.9,
+  "durability": 48.9,
   "max_durability": 125.0,
-  "volatility": 0.30000000000000016,
+  "volatility": 0.31000000000000016,
   "resilience": 0.75,
   "worth": 100,
-  "affinities": {}
+  "affinities": {
+    "Restoration": 0.1
+  }
 }
