@@ -3,30 +3,30 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37357
+37382
 
 ## Oldest Item
-Phantom Relic of Embers
+Mortal Blade of Judgement
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.93
 - Average Volatility: 0.38
-- Average Durability: 61.47
+- Average Durability: 59.37
 
 ## Dominant Factions
+- Order: 0.7
 - Stability: 0.6
-- Order: 0.5
-- DEX: 0.2
+- DEX: 0.3
 
 ## Extremes
 - Most Stable Item: Mortal Blade of Judgement
 - Most Volatile Item: Glowing Sigil of Mirage
 
 ## Recent Events
-- MUTATED: 'Iridescent Shard of Frost' evolved to generation 19.
-- MUTATED: 'Shattered Sigil of the Deep' evolved to generation 33.
-- STABLE: 'Phantom Relic of Embers' did not mutate this tick.
+- MUTATED: 'Glowing Sigil of Mirage' evolved to generation 21.
+- STABLE: 'Mundane Edge of Echoes' did not mutate this tick.
+- MUTATED: 'Mundane Edge of Echoes' evolved to generation 7.
 
 ## Lifecycle Stats
 - Items Created: 456
@@ -40,8 +40,8 @@ Phantom Relic of Embers
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37357
-- Successful Mutations: 15538
+- Mutations Attempted: 37382
+- Successful Mutations: 15554
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Phantom Relic of Embers
 
 ## Economy
 - Total Currency: 837400
-- Currency per Tick (avg): 22.42
+- Currency per Tick (avg): 22.4
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
