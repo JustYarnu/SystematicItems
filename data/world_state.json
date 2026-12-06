@@ -1,21 +1,21 @@
 {
   "currency": 839500,
-  "tick": 37557,
+  "tick": 37582,
   "mutation_stats": {
-    "attempted": 37557,
-    "success": 15617
+    "attempted": 37582,
+    "success": 15628
   },
   "recent_events": [
-    "MUTATED: 'Phantom Relic of Embers' evolved to generation 13.",
+    "STABLE: 'Cursed Rapier of Iron' did not mutate this tick.",
     "STABLE: 'Glowing Sigil of Mirage' did not mutate this tick.",
-    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.",
-    "MUTATED: 'Phantom Relic of Embers' evolved to generation 14.",
-    "STABLE: 'Glacial Spear of Might' did not mutate this tick.",
-    "MUTATED: 'Mortal Blade of Judgement' evolved to generation 9.",
-    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
-    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
     "STABLE: 'Phantom Relic of Embers' did not mutate this tick.",
-    "MUTATED: 'Phantom Relic of Embers' evolved to generation 15."
+    "MUTATED: 'Glacial Spear of Might' evolved to generation 15.",
+    "MUTATED: 'Mortal Blade of Whispers' evolved to generation 30.",
+    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
+    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 11.",
+    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick."
   ],
   "created": 457,
   "avg_lifespan": 35.56152125279644,
