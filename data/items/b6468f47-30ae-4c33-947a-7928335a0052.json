@@ -2,7 +2,7 @@
   "id": "b6468f47-30ae-4c33-947a-7928335a0052",
   "name": "Phantom Relic of Embers",
   "type": "Artifact",
-  "generation": 8,
+  "generation": 10,
   "damage": 17.0,
   "damage_type": [
     "Physical",
@@ -14,11 +14,11 @@
   "crit_rate": 0.01,
   "str_mod": 1.0,
   "dex_mod": 1.2499999999999998,
-  "rarity": 1.5,
-  "durability": 60.32000000000001,
-  "max_durability": 106.0,
-  "volatility": 0.41000000000000014,
-  "resilience": 0.63,
+  "rarity": 2.5,
+  "durability": 53.36000000000001,
+  "max_durability": 101.0,
+  "volatility": 0.48000000000000015,
+  "resilience": 0.68,
   "worth": 100,
   "affinities": {
     "Order": 0.1
