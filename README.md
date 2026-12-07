@@ -3,16 +3,16 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37582
+37607
 
 ## Oldest Item
 Brittle Shard of the Glacier
 
 ## Ecosystem Summary
 - Active Items: 10
-- Average Rarity: 2.08
-- Average Volatility: 0.5
-- Average Durability: 45.8
+- Average Rarity: 2.28
+- Average Volatility: 0.51
+- Average Durability: 43.83
 
 ## Dominant Factions
 - Order: 0.8
@@ -21,12 +21,12 @@ Brittle Shard of the Glacier
 
 ## Extremes
 - Most Stable Item: Glacial Spear of Might
-- Most Volatile Item: Glowing Sigil of Mirage
+- Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Iridescent Shard of Frost' did not mutate this tick.
-- STABLE: 'Mundane Edge of Echoes' did not mutate this tick.
-- STABLE: 'Iridescent Shard of Frost' did not mutate this tick.
+- STABLE: 'Mortal Blade of Judgement' did not mutate this tick.
+- STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.
+- STABLE: 'Glacial Spear of Might' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 457
@@ -40,8 +40,8 @@ Brittle Shard of the Glacier
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37582
-- Successful Mutations: 15628
+- Mutations Attempted: 37607
+- Successful Mutations: 15639
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Brittle Shard of the Glacier
 
 ## Economy
 - Total Currency: 839500
-- Currency per Tick (avg): 22.34
+- Currency per Tick (avg): 22.32
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
