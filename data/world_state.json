@@ -1,23 +1,23 @@
 {
-  "currency": 839500,
-  "tick": 37607,
+  "currency": 841200,
+  "tick": 37632,
   "mutation_stats": {
-    "attempted": 37607,
-    "success": 15639
+    "attempted": 37632,
+    "success": 15653
   },
   "recent_events": [
-    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 38.",
-    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 28.",
-    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
-    "MUTATED: 'Blessed Blade of Embers' evolved to generation 26.",
-    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Might' did not mutate this tick."
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 39.",
+    "MUTATED: 'Blessed Blade of Embers' evolved to generation 29.",
+    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 12.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "MUTATED: 'Mortal Blade of Judgement' evolved to generation 13.",
+    "STABLE: 'Heavy Blade of Might' did not mutate this tick.",
+    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 13.",
+    "MUTATED: 'Brittle Shard of the Glacier' evolved to generation 5.",
+    "MUTATED: 'Mortal Blade of Judgement' evolved to generation 14."
   ],
-  "created": 457,
-  "avg_lifespan": 35.56152125279644,
-  "archived": 447
+  "created": 458,
+  "avg_lifespan": 35.553571428571445,
+  "archived": 448
 }

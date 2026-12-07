@@ -3,34 +3,34 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37607
+37632
 
 ## Oldest Item
-Brittle Shard of the Glacier
+Heavy Blade of Might
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 2.28
-- Average Volatility: 0.51
-- Average Durability: 43.83
+- Average Volatility: 0.47
+- Average Durability: 48.69
 
 ## Dominant Factions
-- Order: 0.8
+- Order: 0.7
 - Stability: 0.6
-- DEX: 0.6
+- DEX: 0.4
 
 ## Extremes
-- Most Stable Item: Glacial Spear of Might
+- Most Stable Item: Heavy Blade of Might
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Mortal Blade of Judgement' did not mutate this tick.
-- STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.
-- STABLE: 'Glacial Spear of Might' did not mutate this tick.
+- MUTATED: 'Mundane Edge of Echoes' evolved to generation 13.
+- MUTATED: 'Brittle Shard of the Glacier' evolved to generation 5.
+- MUTATED: 'Mortal Blade of Judgement' evolved to generation 14.
 
 ## Lifecycle Stats
-- Items Created: 457
-- Items Archived: 447
+- Items Created: 458
+- Items Archived: 448
 - Avg Lifespan (ticks): 35.6
 
 ### Distribution chart
@@ -40,8 +40,8 @@ Brittle Shard of the Glacier
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37607
-- Successful Mutations: 15639
+- Mutations Attempted: 37632
+- Successful Mutations: 15653
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -56,8 +56,8 @@ Brittle Shard of the Glacier
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 839500
-- Currency per Tick (avg): 22.32
+- Total Currency: 841200
+- Currency per Tick (avg): 22.35
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
