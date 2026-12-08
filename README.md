@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37657
+37682
 
 ## Oldest Item
 Heavy Blade of Might
@@ -11,22 +11,22 @@ Heavy Blade of Might
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 2.38
-- Average Volatility: 0.47
-- Average Durability: 46.52
+- Average Volatility: 0.48
+- Average Durability: 42.66
 
 ## Dominant Factions
+- Stability: 0.8
 - Order: 0.8
-- Stability: 0.7
-- DEX: 0.4
+- DEX: 0.5
 
 ## Extremes
 - Most Stable Item: Heavy Blade of Might
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Glowing Sigil of Mirage' did not mutate this tick.
-- MUTATED: 'Mortal Blade of Judgement' evolved to generation 17.
-- MUTATED: 'Cursed Rapier of Iron' evolved to generation 19.
+- MUTATED: 'Iridescent Shard of Frost' evolved to generation 31.
+- MUTATED: 'Iridescent Shard of Frost' evolved to generation 32.
+- MUTATED: 'Iridescent Shard of Frost' evolved to generation 33.
 
 ## Lifecycle Stats
 - Items Created: 458
@@ -40,8 +40,8 @@ Heavy Blade of Might
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37657
-- Successful Mutations: 15664
+- Mutations Attempted: 37682
+- Successful Mutations: 15677
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Heavy Blade of Might
 
 ## Economy
 - Total Currency: 841200
-- Currency per Tick (avg): 22.34
+- Currency per Tick (avg): 22.32
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
