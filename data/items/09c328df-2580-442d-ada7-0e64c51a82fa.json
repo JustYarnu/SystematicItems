@@ -2,7 +2,7 @@
   "id": "09c328df-2580-442d-ada7-0e64c51a82fa",
   "name": "Glowing Sigil of Mirage",
   "type": "Focus",
-  "generation": 46,
+  "generation": 48,
   "damage": 26.5,
   "damage_type": [
     "Physical",
@@ -10,11 +10,11 @@
     "Cosmic"
   ],
   "crit_damage": 3.0,
-  "crit_rate": 0.01,
+  "crit_rate": 0.10169925001442312,
   "str_mod": 1.1,
   "dex_mod": 1.35,
   "rarity": 3.0,
-  "durability": 9.429999999999993,
+  "durability": 3.909999999999993,
   "max_durability": 117.0,
   "volatility": 0.5792481250360577,
   "resilience": 0.81,

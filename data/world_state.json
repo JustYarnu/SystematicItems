@@ -1,23 +1,23 @@
 {
-  "currency": 841200,
-  "tick": 37732,
+  "currency": 842300,
+  "tick": 37757,
   "mutation_stats": {
-    "attempted": 37732,
-    "success": 15703
+    "attempted": 37757,
+    "success": 15713
   },
   "recent_events": [
-    "MUTATED: 'Glacial Spear of Might' evolved to generation 19.",
-    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
-    "STABLE: 'Glowing Sigil of Mirage' did not mutate this tick.",
-    "MUTATED: 'Phantom Relic of Embers' evolved to generation 28.",
+    "STABLE: 'Heavy Blade of Might' did not mutate this tick.",
+    "MUTATED: 'Cursed Rapier of Iron' evolved to generation 24.",
+    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 47.",
     "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "MUTATED: 'Phantom Relic of Embers' evolved to generation 29.",
-    "MUTATED: 'Cursed Rapier of Iron' evolved to generation 23.",
-    "STABLE: 'Cursed Rapier of Iron' did not mutate this tick.",
-    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 46.",
-    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 18."
+    "MUTATED: 'Blessed Blade of Embers' evolved to generation 35.",
+    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 48.",
+    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 36.",
+    "STABLE: 'Blessed Blade of Embers' did not mutate this tick.",
+    "STABLE: 'Blessed Blade of Embers' did not mutate this tick.",
+    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick."
   ],
-  "created": 458,
-  "avg_lifespan": 35.553571428571445,
-  "archived": 448
+  "created": 459,
+  "avg_lifespan": 35.51893095768376,
+  "archived": 449
 }
