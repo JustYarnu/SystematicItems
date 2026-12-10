@@ -3,34 +3,34 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37757
+37782
 
 ## Oldest Item
-Echoing Core of the Glacier
+Vampiric Focus of Grace
 
 ## Ecosystem Summary
 - Active Items: 10
-- Average Rarity: 2.58
-- Average Volatility: 0.47
-- Average Durability: 41.24
+- Average Rarity: 1.83
+- Average Volatility: 0.35
+- Average Durability: 65.78
 
 ## Dominant Factions
-- Stability: 1.1
-- Order: 0.8
-- DEX: 0.5
+- Stability: 0.5
+- Chaos: 0.3
+- Order: 0.2
 
 ## Extremes
-- Most Stable Item: Echoing Core of the Glacier
+- Most Stable Item: Dread Bow of Blight
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Blessed Blade of Embers' did not mutate this tick.
-- STABLE: 'Blessed Blade of Embers' did not mutate this tick.
-- STABLE: 'Iridescent Shard of Frost' did not mutate this tick.
+- STABLE: 'Vampiric Focus of Grace' did not mutate this tick.
+- STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.
+- STABLE: 'Heavy Blade of Might' did not mutate this tick.
 
 ## Lifecycle Stats
-- Items Created: 459
-- Items Archived: 449
+- Items Created: 462
+- Items Archived: 452
 - Avg Lifespan (ticks): 35.5
 
 ### Distribution chart
@@ -40,24 +40,24 @@ Echoing Core of the Glacier
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37757
-- Successful Mutations: 15713
+- Mutations Attempted: 37782
+- Successful Mutations: 15721
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
 
 ## Rarity Distribution
-- Common: 5
-- Uncommon: 3
-- Rare: 2
+- Common: 8
+- Uncommon: 1
+- Rare: 1
 - Epic: 0
 - Legendary+: 0
 
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 842300
-- Currency per Tick (avg): 22.31
+- Total Currency: 848550
+- Currency per Tick (avg): 22.46
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)

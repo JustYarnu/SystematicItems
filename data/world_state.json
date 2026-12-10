@@ -1,23 +1,23 @@
 {
-  "currency": 842300,
-  "tick": 37757,
+  "currency": 848550,
+  "tick": 37782,
   "mutation_stats": {
-    "attempted": 37757,
-    "success": 15713
+    "attempted": 37782,
+    "success": 15721
   },
   "recent_events": [
-    "STABLE: 'Heavy Blade of Might' did not mutate this tick.",
-    "MUTATED: 'Cursed Rapier of Iron' evolved to generation 24.",
-    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 47.",
-    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
-    "MUTATED: 'Blessed Blade of Embers' evolved to generation 35.",
-    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 48.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 36.",
-    "STABLE: 'Blessed Blade of Embers' did not mutate this tick.",
-    "STABLE: 'Blessed Blade of Embers' did not mutate this tick.",
-    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick."
+    "MUTATED: 'Blessed Blade of Embers' evolved to generation 37.",
+    "REPLACED WITH: 'Dread Bow of Blight' (3d4f77b3-b217-44ce-a2a3-98e28cd0e962)",
+    "MUTATED: 'Brittle Shard of the Glacier' evolved to generation 11.",
+    "MUTATED: 'Heavy Blade of Might' evolved to generation 3.",
+    "MUTATED: 'Glowing Sigil of Mirage' evolved to generation 50.",
+    "REPLACED WITH: 'Vampiric Focus of Grace' (0eb5ad67-8d28-467d-94f7-1e669c61cc3d)",
+    "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
+    "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
+    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.",
+    "STABLE: 'Heavy Blade of Might' did not mutate this tick."
   ],
-  "created": 459,
-  "avg_lifespan": 35.51893095768376,
-  "archived": 449
+  "created": 462,
+  "avg_lifespan": 35.54646017699117,
+  "archived": 452
 }
