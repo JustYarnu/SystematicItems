@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37782
+37807
 
 ## Oldest Item
 Vampiric Focus of Grace
@@ -11,8 +11,8 @@ Vampiric Focus of Grace
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.83
-- Average Volatility: 0.35
-- Average Durability: 65.78
+- Average Volatility: 0.36
+- Average Durability: 65.13
 
 ## Dominant Factions
 - Stability: 0.5
@@ -24,9 +24,9 @@ Vampiric Focus of Grace
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Vampiric Focus of Grace' did not mutate this tick.
-- STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.
 - STABLE: 'Heavy Blade of Might' did not mutate this tick.
+- STABLE: 'Heavy Blade of Might' did not mutate this tick.
+- STABLE: 'Mortal Blade of Judgement' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 462
@@ -40,8 +40,8 @@ Vampiric Focus of Grace
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37782
-- Successful Mutations: 15721
+- Mutations Attempted: 37807
+- Successful Mutations: 15728
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Vampiric Focus of Grace
 
 ## Economy
 - Total Currency: 848550
-- Currency per Tick (avg): 22.46
+- Currency per Tick (avg): 22.44
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
