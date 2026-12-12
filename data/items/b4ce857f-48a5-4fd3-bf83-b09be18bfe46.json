@@ -2,7 +2,7 @@
   "id": "b4ce857f-48a5-4fd3-bf83-b09be18bfe46",
   "name": "Cursed Rapier of Iron",
   "type": "Generic",
-  "generation": 25,
+  "generation": 26,
   "damage": 18.0,
   "damage_type": [
     "Physical",
@@ -13,9 +13,9 @@
   "str_mod": 1.2000000000000002,
   "dex_mod": 1.2000000000000002,
   "rarity": 1,
-  "durability": 46.99999999999999,
+  "durability": 43.49999999999999,
   "max_durability": 120.0,
-  "volatility": 0.5700000000000001,
+  "volatility": 0.53,
   "resilience": 0.75,
   "worth": 100,
   "affinities": {
