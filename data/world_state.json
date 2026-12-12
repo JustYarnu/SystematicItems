@@ -1,21 +1,21 @@
 {
   "currency": 848550,
-  "tick": 37832,
+  "tick": 37857,
   "mutation_stats": {
-    "attempted": 37832,
-    "success": 15735
+    "attempted": 37857,
+    "success": 15748
   },
   "recent_events": [
-    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 38.",
-    "MUTATED: 'Brittle Shard of the Glacier' evolved to generation 14.",
-    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.",
-    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 21.",
     "STABLE: 'Heavy Blade of Might' did not mutate this tick.",
-    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 3.",
+    "MUTATED: 'Heavy Blade of Might' evolved to generation 8.",
+    "STABLE: 'Mortal Blade of Judgement' did not mutate this tick.",
     "STABLE: 'Dread Bow of Blight' did not mutate this tick.",
-    "MUTATED: 'Heavy Blade of Might' evolved to generation 5.",
-    "STABLE: 'Echoing Core of the Glacier' did not mutate this tick."
+    "STABLE: 'Dread Bow of Blight' did not mutate this tick.",
+    "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
+    "MUTATED: 'Cursed Rapier of Iron' evolved to generation 28.",
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 4.",
+    "MUTATED: 'Brittle Shard of the Glacier' evolved to generation 15."
   ],
   "created": 462,
   "avg_lifespan": 35.54646017699117,

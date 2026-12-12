@@ -3,16 +3,16 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37832
+37857
 
 ## Oldest Item
-Echoing Core of the Glacier
+Corrosive Blade of Grace
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.83
-- Average Volatility: 0.36
-- Average Durability: 61.44
+- Average Volatility: 0.39
+- Average Durability: 58.88
 
 ## Dominant Factions
 - Stability: 0.5
@@ -20,13 +20,13 @@ Echoing Core of the Glacier
 - Order: 0.2
 
 ## Extremes
-- Most Stable Item: Dread Bow of Blight
+- Most Stable Item: Echoing Core of the Glacier
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Dread Bow of Blight' did not mutate this tick.
-- MUTATED: 'Heavy Blade of Might' evolved to generation 5.
-- STABLE: 'Echoing Core of the Glacier' did not mutate this tick.
+- MUTATED: 'Cursed Rapier of Iron' evolved to generation 28.
+- MUTATED: 'Dread Bow of Blight' evolved to generation 4.
+- MUTATED: 'Brittle Shard of the Glacier' evolved to generation 15.
 
 ## Lifecycle Stats
 - Items Created: 462
@@ -40,8 +40,8 @@ Echoing Core of the Glacier
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37832
-- Successful Mutations: 15735
+- Mutations Attempted: 37857
+- Successful Mutations: 15748
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Echoing Core of the Glacier
 
 ## Economy
 - Total Currency: 848550
-- Currency per Tick (avg): 22.43
+- Currency per Tick (avg): 22.41
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
