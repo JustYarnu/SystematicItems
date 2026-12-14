@@ -3,16 +3,16 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37907
+37932
 
 ## Oldest Item
-Corrosive Blade of Grace
+Vampiric Focus of Grace
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.93
-- Average Volatility: 0.41
-- Average Durability: 50.48
+- Average Volatility: 0.42
+- Average Durability: 49.45
 
 ## Dominant Factions
 - Stability: 0.6
@@ -24,9 +24,9 @@ Corrosive Blade of Grace
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Dread Bow of Blight' did not mutate this tick.
-- STABLE: 'Dread Bow of Blight' did not mutate this tick.
-- STABLE: 'Corrosive Blade of Grace' did not mutate this tick.
+- MUTATED: 'Mundane Edge of Echoes' evolved to generation 24.
+- STABLE: 'Mortal Blade of Judgement' did not mutate this tick.
+- MUTATED: 'Corrosive Blade of Grace' evolved to generation 6.
 
 ## Lifecycle Stats
 - Items Created: 462
@@ -40,8 +40,8 @@ Corrosive Blade of Grace
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37907
-- Successful Mutations: 15765
+- Mutations Attempted: 37932
+- Successful Mutations: 15773
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Corrosive Blade of Grace
 
 ## Economy
 - Total Currency: 848550
-- Currency per Tick (avg): 22.39
+- Currency per Tick (avg): 22.37
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
