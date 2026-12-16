@@ -3,34 +3,34 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-37957
+37982
 
 ## Oldest Item
-Corrosive Blade of Grace
+Mundane Focus of Decay
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.93
-- Average Volatility: 0.44
-- Average Durability: 44.81
+- Average Volatility: 0.41
+- Average Durability: 51.68
 
 ## Dominant Factions
 - Stability: 0.7
-- DEX: 0.4
 - Order: 0.3
+- Restoration: 0.3
 
 ## Extremes
-- Most Stable Item: Echoing Core of the Glacier
+- Most Stable Item: Mundane Focus of Decay
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Heavy Blade of Might' did not mutate this tick.
-- MUTATED: 'Echoing Core of the Glacier' evolved to generation 9.
-- STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.
+- MUTATED: 'Iridescent Shard of Frost' evolved to generation 44.
+- STABLE: 'Dread Bow of Blight' did not mutate this tick.
+- STABLE: 'Vampiric Focus of Grace' did not mutate this tick.
 
 ## Lifecycle Stats
-- Items Created: 462
-- Items Archived: 452
+- Items Created: 463
+- Items Archived: 453
 - Avg Lifespan (ticks): 35.5
 
 ### Distribution chart
@@ -40,8 +40,8 @@ Corrosive Blade of Grace
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 37957
-- Successful Mutations: 15783
+- Mutations Attempted: 37982
+- Successful Mutations: 15793
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -56,8 +56,8 @@ Corrosive Blade of Grace
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 848550
-- Currency per Tick (avg): 22.36
+- Total Currency: 849800
+- Currency per Tick (avg): 22.37
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)

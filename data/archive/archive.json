@@ -12201,5 +12201,33 @@
       "Scarceness": 0.2,
       "DEX": 0.1
     }
+  },
+  {
+    "id": "9f08b5f8-fd0a-42db-8a3f-7903d1e14f3b",
+    "name": "Mortal Blade of Judgement",
+    "type": "Sword",
+    "generation": 23,
+    "damage": 33.0,
+    "damage_type": [
+      "Physical",
+      "Slashing",
+      "Holy"
+    ],
+    "crit_damage": 2,
+    "crit_rate": 0.01,
+    "str_mod": 1.4500000000000002,
+    "dex_mod": 1.2500000000000002,
+    "rarity": 1,
+    "durability": -0.33000000000000584,
+    "max_durability": 89.0,
+    "volatility": 0.49000000000000044,
+    "resilience": 0.58,
+    "worth": 1250,
+    "affinities": {
+      "Chaos": 0.2,
+      "Order": 0.1,
+      "DEX": 0.2,
+      "Stability": 0.1
+    }
   }
 ]

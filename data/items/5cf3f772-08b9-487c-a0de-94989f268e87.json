@@ -2,7 +2,7 @@
   "id": "5cf3f772-08b9-487c-a0de-94989f268e87",
   "name": "Brittle Shard of the Glacier",
   "type": "Dagger",
-  "generation": 18,
+  "generation": 20,
   "damage": 29.0,
   "damage_type": [
     "Physical",
@@ -14,12 +14,12 @@
   "str_mod": 1.0,
   "dex_mod": 1.0,
   "rarity": 2,
-  "durability": 20.300000000000008,
+  "durability": 12.900000000000007,
   "max_durability": 126.0,
-  "volatility": 0.37000000000000033,
+  "volatility": 0.35000000000000037,
   "resilience": 0.7999999999999999,
   "worth": 100,
   "affinities": {
-    "Stability": 0.2
+    "Stability": 0.3
   }
 }
