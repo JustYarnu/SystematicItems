@@ -1,23 +1,23 @@
 {
-  "currency": 849800,
-  "tick": 38082,
+  "currency": 851900,
+  "tick": 38107,
   "mutation_stats": {
-    "attempted": 38082,
-    "success": 15838
+    "attempted": 38107,
+    "success": 15848
   },
   "recent_events": [
-    "STABLE: 'Heavy Blade of Might' did not mutate this tick.",
-    "MUTATED: 'Mundane Focus of Decay' evolved to generation 6.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 51.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 52.",
-    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.",
-    "STABLE: 'Heavy Blade of Might' did not mutate this tick.",
-    "STABLE: 'Dread Bow of Blight' did not mutate this tick.",
-    "STABLE: 'Echoing Core of the Glacier' did not mutate this tick.",
-    "STABLE: 'Echoing Core of the Glacier' did not mutate this tick.",
-    "STABLE: 'Mundane Focus of Decay' did not mutate this tick."
+    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "STABLE: 'Cursed Rapier of Iron' did not mutate this tick.",
+    "REPLACED WITH: 'Zealous Relic of Whispers' (ab89d216-bb2d-41fc-8d97-ecef8ee5b944)",
+    "MUTATED: 'Mundane Focus of Decay' evolved to generation 8.",
+    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 13.",
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 12.",
+    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
+    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 2.",
+    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick."
   ],
-  "created": 463,
-  "avg_lifespan": 35.51876379690951,
-  "archived": 453
+  "created": 464,
+  "avg_lifespan": 35.5286343612335,
+  "archived": 454
 }
