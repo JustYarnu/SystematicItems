@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38107
+38132
 
 ## Oldest Item
 Zealous Relic of Whispers
@@ -11,12 +11,12 @@ Zealous Relic of Whispers
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 2.08
-- Average Volatility: 0.44
-- Average Durability: 48.29
+- Average Volatility: 0.45
+- Average Durability: 45.01
 
 ## Dominant Factions
 - Stability: 0.8
-- DEX: 0.6
+- DEX: 0.7
 - Order: 0.5
 
 ## Extremes
@@ -24,9 +24,9 @@ Zealous Relic of Whispers
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Iridescent Shard of Frost' did not mutate this tick.
-- MUTATED: 'Zealous Relic of Whispers' evolved to generation 2.
-- STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.
+- MUTATED: 'Dread Bow of Blight' evolved to generation 13.
+- MUTATED: 'Dread Bow of Blight' evolved to generation 14.
+- STABLE: 'Dread Bow of Blight' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 464
@@ -40,8 +40,8 @@ Zealous Relic of Whispers
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38107
-- Successful Mutations: 15848
+- Mutations Attempted: 38132
+- Successful Mutations: 15860
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Zealous Relic of Whispers
 
 ## Economy
 - Total Currency: 851900
-- Currency per Tick (avg): 22.36
+- Currency per Tick (avg): 22.34
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)

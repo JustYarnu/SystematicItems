@@ -1,21 +1,21 @@
 {
   "currency": 851900,
-  "tick": 38107,
+  "tick": 38132,
   "mutation_stats": {
-    "attempted": 38107,
-    "success": 15848
+    "attempted": 38132,
+    "success": 15860
   },
   "recent_events": [
-    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
-    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
-    "STABLE: 'Cursed Rapier of Iron' did not mutate this tick.",
-    "REPLACED WITH: 'Zealous Relic of Whispers' (ab89d216-bb2d-41fc-8d97-ecef8ee5b944)",
-    "MUTATED: 'Mundane Focus of Decay' evolved to generation 8.",
-    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 13.",
-    "MUTATED: 'Dread Bow of Blight' evolved to generation 12.",
-    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
-    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 2.",
-    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick."
+    "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
+    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
+    "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
+    "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
+    "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
+    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 3.",
+    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.",
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 13.",
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 14.",
+    "STABLE: 'Dread Bow of Blight' did not mutate this tick."
   ],
   "created": 464,
   "avg_lifespan": 35.5286343612335,

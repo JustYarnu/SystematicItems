@@ -2,7 +2,7 @@
   "id": "ab89d216-bb2d-41fc-8d97-ecef8ee5b944",
   "name": "Zealous Relic of Whispers",
   "type": "Artifact",
-  "generation": 2,
+  "generation": 3,
   "damage": 10.0,
   "damage_type": [
     "Physical",
@@ -14,9 +14,9 @@
   "str_mod": 1.15,
   "dex_mod": 1.12,
   "rarity": 1.5,
-  "durability": 98.0,
+  "durability": 93.1,
   "max_durability": 95.0,
-  "volatility": 0.25,
+  "volatility": 0.22000000000000003,
   "resilience": 0.55,
   "worth": 100,
   "affinities": {}
