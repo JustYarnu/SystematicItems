@@ -2,7 +2,7 @@
   "id": "70cfe2fd-257c-4b56-b1cb-40b30de8f3f1",
   "name": "Iridescent Shard of Frost",
   "type": "Dagger",
-  "generation": 48,
+  "generation": 50,
   "damage": 43.0,
   "damage_type": [
     "Physical",
@@ -15,9 +15,9 @@
   "str_mod": 1.2000000000000002,
   "dex_mod": 1.2,
   "rarity": 8,
-  "durability": 47.41022603565838,
+  "durability": 43.21022603565838,
   "max_durability": 163.0,
-  "volatility": 0.6200000000000003,
+  "volatility": 0.5700000000000003,
   "resilience": 0.8999999999999999,
   "worth": 100,
   "affinities": {
@@ -25,6 +25,6 @@
     "DEX": 0.1,
     "Chaos": 0.1,
     "Stability": 0.1,
-    "Restoration": 0.2
+    "Restoration": 0.3
   }
 }
