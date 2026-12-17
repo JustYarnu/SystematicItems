@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38057
+38082
 
 ## Oldest Item
 Mundane Focus of Decay
@@ -11,22 +11,22 @@ Mundane Focus of Decay
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 2.03
-- Average Volatility: 0.44
-- Average Durability: 44.35
+- Average Volatility: 0.46
+- Average Durability: 40.97
 
 ## Dominant Factions
 - Stability: 0.9
-- Restoration: 0.5
-- Order: 0.4
+- Order: 0.6
+- DEX: 0.6
 
 ## Extremes
 - Most Stable Item: Mundane Focus of Decay
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Cursed Rapier of Iron' did not mutate this tick.
-- MUTATED: 'Corrosive Blade of Grace' evolved to generation 11.
-- MUTATED: 'Cursed Rapier of Iron' evolved to generation 37.
+- STABLE: 'Echoing Core of the Glacier' did not mutate this tick.
+- STABLE: 'Echoing Core of the Glacier' did not mutate this tick.
+- STABLE: 'Mundane Focus of Decay' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 463
@@ -40,8 +40,8 @@ Mundane Focus of Decay
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38057
-- Successful Mutations: 15830
+- Mutations Attempted: 38082
+- Successful Mutations: 15838
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Mundane Focus of Decay
 
 ## Economy
 - Total Currency: 849800
-- Currency per Tick (avg): 22.33
+- Currency per Tick (avg): 22.32
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
