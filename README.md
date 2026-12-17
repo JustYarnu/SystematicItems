@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38007
+38032
 
 ## Oldest Item
 Mundane Focus of Decay
@@ -11,12 +11,12 @@ Mundane Focus of Decay
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.93
-- Average Volatility: 0.41
-- Average Durability: 51.62
+- Average Volatility: 0.43
+- Average Durability: 49.08
 
 ## Dominant Factions
-- Stability: 0.8
-- Order: 0.3
+- Stability: 0.9
+- Restoration: 0.4
 - DEX: 0.3
 
 ## Extremes
@@ -24,9 +24,9 @@ Mundane Focus of Decay
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Cursed Rapier of Iron' did not mutate this tick.
-- MUTATED: 'Iridescent Shard of Frost' evolved to generation 45.
-- MUTATED: 'Brittle Shard of the Glacier' evolved to generation 22.
+- STABLE: 'Echoing Core of the Glacier' did not mutate this tick.
+- MUTATED: 'Iridescent Shard of Frost' evolved to generation 48.
+- MUTATED: 'Dread Bow of Blight' evolved to generation 11.
 
 ## Lifecycle Stats
 - Items Created: 463
@@ -40,8 +40,8 @@ Mundane Focus of Decay
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38007
-- Successful Mutations: 15806
+- Mutations Attempted: 38032
+- Successful Mutations: 15817
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Mundane Focus of Decay
 
 ## Economy
 - Total Currency: 849800
-- Currency per Tick (avg): 22.36
+- Currency per Tick (avg): 22.34
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
