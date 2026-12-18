@@ -3,34 +3,34 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38207
+38232
 
 ## Oldest Item
-Nimble Relic of Whispers
+Resolute Axe of Might
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 2.13
-- Average Volatility: 0.44
-- Average Durability: 43.7
+- Average Volatility: 0.43
+- Average Durability: 52.04
 
 ## Dominant Factions
-- DEX: 0.9
+- DEX: 0.8
 - Stability: 0.5
-- Order: 0.5
+- Order: 0.4
 
 ## Extremes
-- Most Stable Item: Nimble Relic of Whispers
+- Most Stable Item: Resolute Axe of Might
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- MUTATED: 'Mundane Edge of Echoes' evolved to generation 39.
+- STABLE: 'Zealous Relic of Whispers' did not mutate this tick.
+- STABLE: 'Iridescent Shard of Frost' did not mutate this tick.
 - STABLE: 'Nimble Relic of Whispers' did not mutate this tick.
-- MUTATED: 'Vampiric Focus of Grace' evolved to generation 19.
 
 ## Lifecycle Stats
-- Items Created: 465
-- Items Archived: 455
+- Items Created: 466
+- Items Archived: 456
 - Avg Lifespan (ticks): 35.5
 
 ### Distribution chart
@@ -40,8 +40,8 @@ Nimble Relic of Whispers
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38207
-- Successful Mutations: 15896
+- Mutations Attempted: 38232
+- Successful Mutations: 15906
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -56,8 +56,8 @@ Nimble Relic of Whispers
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 853500
-- Currency per Tick (avg): 22.34
+- Total Currency: 854750
+- Currency per Tick (avg): 22.36
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
