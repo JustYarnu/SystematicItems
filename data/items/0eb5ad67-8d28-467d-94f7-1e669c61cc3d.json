@@ -2,8 +2,8 @@
   "id": "0eb5ad67-8d28-467d-94f7-1e669c61cc3d",
   "name": "Vampiric Focus of Grace",
   "type": "Focus",
-  "generation": 16,
-  "damage": 15.5,
+  "generation": 19,
+  "damage": 17.5,
   "damage_type": [
     "Physical",
     "Blood",
@@ -14,14 +14,15 @@
   "str_mod": 1.25,
   "dex_mod": 1.6,
   "rarity": 1,
-  "durability": 15.8,
-  "max_durability": 90.0,
-  "volatility": 0.42000000000000026,
+  "durability": 4.800000000000001,
+  "max_durability": 92.0,
+  "volatility": 0.49000000000000027,
   "resilience": 0.4,
   "worth": 100,
   "affinities": {
     "Stability": 0.1,
     "Order": 0.1,
-    "Chaos": 0.1
+    "Chaos": 0.1,
+    "STR": 0.1
   }
 }

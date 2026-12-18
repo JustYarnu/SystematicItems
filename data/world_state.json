@@ -1,21 +1,21 @@
 {
   "currency": 853500,
-  "tick": 38182,
+  "tick": 38207,
   "mutation_stats": {
-    "attempted": 38182,
-    "success": 15885
+    "attempted": 38207,
+    "success": 15896
   },
   "recent_events": [
     "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
+    "MUTATED: 'Heavy Blade of Might' evolved to generation 21.",
     "STABLE: 'Dread Bow of Blight' did not mutate this tick.",
-    "MUTATED: 'Dread Bow of Blight' evolved to generation 17.",
-    "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
-    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
+    "MUTATED: 'Vampiric Focus of Grace' evolved to generation 18.",
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 18.",
     "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
-    "STABLE: 'Echoing Core of the Glacier' did not mutate this tick.",
-    "MUTATED: 'Heavy Blade of Might' evolved to generation 20.",
-    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 16.",
-    "MUTATED: 'Mundane Focus of Decay' evolved to generation 13."
+    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
+    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 39.",
+    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
+    "MUTATED: 'Vampiric Focus of Grace' evolved to generation 19."
   ],
   "created": 465,
   "avg_lifespan": 35.51648351648354,
