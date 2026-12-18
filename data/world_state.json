@@ -1,21 +1,21 @@
 {
   "currency": 853500,
-  "tick": 38157,
+  "tick": 38182,
   "mutation_stats": {
-    "attempted": 38157,
-    "success": 15871
+    "attempted": 38182,
+    "success": 15885
   },
   "recent_events": [
-    "REPLACED WITH: 'Nimble Relic of Whispers' (c1abc3e9-9bda-4bff-a3b0-686affac8320)",
-    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
-    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 14.",
-    "MUTATED: 'Echoing Core of the Glacier' evolved to generation 13.",
+    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
+    "STABLE: 'Dread Bow of Blight' did not mutate this tick.",
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 17.",
     "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
-    "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
-    "MUTATED: 'Dread Bow of Blight' evolved to generation 16.",
-    "MUTATED: 'Heavy Blade of Might' evolved to generation 17.",
-    "STABLE: 'Heavy Blade of Might' did not mutate this tick.",
-    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick."
+    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "STABLE: 'Echoing Core of the Glacier' did not mutate this tick.",
+    "MUTATED: 'Heavy Blade of Might' evolved to generation 20.",
+    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 16.",
+    "MUTATED: 'Mundane Focus of Decay' evolved to generation 13."
   ],
   "created": 465,
   "avg_lifespan": 35.51648351648354,
