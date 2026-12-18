@@ -1,23 +1,23 @@
 {
-  "currency": 851900,
-  "tick": 38132,
+  "currency": 853500,
+  "tick": 38157,
   "mutation_stats": {
-    "attempted": 38132,
-    "success": 15860
+    "attempted": 38157,
+    "success": 15871
   },
   "recent_events": [
-    "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
-    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
+    "REPLACED WITH: 'Nimble Relic of Whispers' (c1abc3e9-9bda-4bff-a3b0-686affac8320)",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 14.",
+    "MUTATED: 'Echoing Core of the Glacier' evolved to generation 13.",
     "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
     "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
-    "STABLE: 'Vampiric Focus of Grace' did not mutate this tick.",
-    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 3.",
-    "STABLE: 'Brittle Shard of the Glacier' did not mutate this tick.",
-    "MUTATED: 'Dread Bow of Blight' evolved to generation 13.",
-    "MUTATED: 'Dread Bow of Blight' evolved to generation 14.",
-    "STABLE: 'Dread Bow of Blight' did not mutate this tick."
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 16.",
+    "MUTATED: 'Heavy Blade of Might' evolved to generation 17.",
+    "STABLE: 'Heavy Blade of Might' did not mutate this tick.",
+    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick."
   ],
-  "created": 464,
-  "avg_lifespan": 35.5286343612335,
-  "archived": 454
+  "created": 465,
+  "avg_lifespan": 35.51648351648354,
+  "archived": 455
 }

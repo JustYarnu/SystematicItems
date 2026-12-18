@@ -2,23 +2,24 @@
   "id": "37d223e8-bf46-44e2-bb9e-10dee600c265",
   "name": "Heavy Blade of Might",
   "type": "Sword",
-  "generation": 15,
-  "damage": 13.5,
+  "generation": 17,
+  "damage": 15.0,
   "damage_type": [
     "Physical",
     "Slashing"
   ],
   "crit_damage": 2.5,
   "crit_rate": 0.01,
-  "str_mod": 1.6,
+  "str_mod": 1.7000000000000002,
   "dex_mod": 1.35,
   "rarity": 1,
-  "durability": 21.57999999999999,
+  "durability": 15.419999999999991,
   "max_durability": 107.0,
-  "volatility": 0.4900000000000004,
+  "volatility": 0.5000000000000003,
   "resilience": 0.71,
   "worth": 100,
   "affinities": {
-    "DEX": 0.1
+    "DEX": 0.1,
+    "Order": 0.1
   }
 }
