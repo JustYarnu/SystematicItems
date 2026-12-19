@@ -1,21 +1,21 @@
 {
   "currency": 855900,
-  "tick": 38282,
+  "tick": 38307,
   "mutation_stats": {
-    "attempted": 38282,
-    "success": 15924
+    "attempted": 38307,
+    "success": 15929
   },
   "recent_events": [
-    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
     "STABLE: 'Mundane Bow of Decay' did not mutate this tick.",
-    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
-    "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
-    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 4.",
     "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
-    "MUTATED: 'Resolute Axe of Might' evolved to generation 2.",
     "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
+    "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
+    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 63.",
+    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
     "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
-    "MUTATED: 'Dread Bow of Blight' evolved to generation 21."
+    "MUTATED: 'Mundane Focus of Decay' evolved to generation 17.",
+    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
+    "STABLE: 'Mundane Bow of Decay' did not mutate this tick."
   ],
   "created": 467,
   "avg_lifespan": 35.457330415754946,
