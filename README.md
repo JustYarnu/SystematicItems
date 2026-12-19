@@ -3,20 +3,20 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38257
+38282
 
 ## Oldest Item
-Resolute Axe of Might
+Mundane Bow of Decay
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 2.13
-- Average Volatility: 0.39
-- Average Durability: 58.02
+- Average Volatility: 0.4
+- Average Durability: 55.38
 
 ## Dominant Factions
 - DEX: 0.8
-- Stability: 0.5
+- Stability: 0.6
 - Order: 0.3
 
 ## Extremes
@@ -24,9 +24,9 @@ Resolute Axe of Might
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- MUTATED: 'Vampiric Focus of Grace' evolved to generation 21.
-- REPLACED WITH: 'Mundane Bow of Decay' (2124a95f-f3e4-4c40-ace4-1fe5b7bb555e)
-- STABLE: 'Mundane Bow of Decay' did not mutate this tick.
+- STABLE: 'Resolute Axe of Might' did not mutate this tick.
+- STABLE: 'Nimble Relic of Whispers' did not mutate this tick.
+- MUTATED: 'Dread Bow of Blight' evolved to generation 21.
 
 ## Lifecycle Stats
 - Items Created: 467
@@ -40,8 +40,8 @@ Resolute Axe of Might
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38257
-- Successful Mutations: 15915
+- Mutations Attempted: 38282
+- Successful Mutations: 15924
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Resolute Axe of Might
 
 ## Economy
 - Total Currency: 855900
-- Currency per Tick (avg): 22.37
+- Currency per Tick (avg): 22.36
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
