@@ -1,21 +1,21 @@
 {
   "currency": 855900,
-  "tick": 38307,
+  "tick": 38332,
   "mutation_stats": {
-    "attempted": 38307,
-    "success": 15929
+    "attempted": 38332,
+    "success": 15940
   },
   "recent_events": [
+    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 19.",
     "STABLE: 'Mundane Bow of Decay' did not mutate this tick.",
-    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
+    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 20.",
+    "MUTATED: 'Resolute Axe of Might' evolved to generation 3.",
+    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
+    "MUTATED: 'Dread Bow of Blight' evolved to generation 23.",
     "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
-    "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 63.",
-    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
-    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
-    "MUTATED: 'Mundane Focus of Decay' evolved to generation 17.",
-    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
-    "STABLE: 'Mundane Bow of Decay' did not mutate this tick."
+    "STABLE: 'Echoing Core of the Glacier' did not mutate this tick.",
+    "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
+    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 43."
   ],
   "created": 467,
   "avg_lifespan": 35.457330415754946,

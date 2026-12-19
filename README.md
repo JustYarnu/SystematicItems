@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38307
+38332
 
 ## Oldest Item
 Mundane Bow of Decay
@@ -12,7 +12,7 @@ Mundane Bow of Decay
 - Active Items: 10
 - Average Rarity: 2.13
 - Average Volatility: 0.41
-- Average Durability: 51.91
+- Average Durability: 47.67
 
 ## Dominant Factions
 - DEX: 0.8
@@ -24,9 +24,9 @@ Mundane Bow of Decay
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- MUTATED: 'Mundane Focus of Decay' evolved to generation 17.
-- STABLE: 'Mundane Focus of Decay' did not mutate this tick.
-- STABLE: 'Mundane Bow of Decay' did not mutate this tick.
+- STABLE: 'Echoing Core of the Glacier' did not mutate this tick.
+- STABLE: 'Resolute Axe of Might' did not mutate this tick.
+- MUTATED: 'Mundane Edge of Echoes' evolved to generation 43.
 
 ## Lifecycle Stats
 - Items Created: 467
@@ -40,8 +40,8 @@ Mundane Bow of Decay
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38307
-- Successful Mutations: 15929
+- Mutations Attempted: 38332
+- Successful Mutations: 15940
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Mundane Bow of Decay
 
 ## Economy
 - Total Currency: 855900
-- Currency per Tick (avg): 22.34
+- Currency per Tick (avg): 22.33
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
