@@ -3,35 +3,35 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38382
+38407
 
 ## Oldest Item
-Mundane Bow of Decay
+Glacial Spear of Eternity
 
 ## Ecosystem Summary
 - Active Items: 10
-- Average Rarity: 2.13
-- Average Volatility: 0.43
-- Average Durability: 44.78
+- Average Rarity: 2.23
+- Average Volatility: 0.42
+- Average Durability: 51.7
 
 ## Dominant Factions
-- DEX: 0.9
-- Stability: 0.6
+- DEX: 0.6
 - Order: 0.4
+- STR: 0.4
 
 ## Extremes
-- Most Stable Item: Mundane Bow of Decay
+- Most Stable Item: Glacial Spear of Eternity
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Echoing Core of the Glacier' did not mutate this tick.
-- STABLE: 'Zealous Relic of Whispers' did not mutate this tick.
-- STABLE: 'Mundane Bow of Decay' did not mutate this tick.
+- STABLE: 'Mundane Focus of Decay' did not mutate this tick.
+- MUTATED: 'Mundane Focus of Decay' evolved to generation 20.
+- MUTATED: 'Echoing Core of the Glacier' evolved to generation 29.
 
 ## Lifecycle Stats
-- Items Created: 467
-- Items Archived: 457
-- Avg Lifespan (ticks): 35.5
+- Items Created: 468
+- Items Archived: 458
+- Avg Lifespan (ticks): 35.4
 
 ### Distribution chart
 ![Lifespan Dist](assets/lifespan_dist.png)
@@ -40,8 +40,8 @@ Mundane Bow of Decay
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38382
-- Successful Mutations: 15960
+- Mutations Attempted: 38407
+- Successful Mutations: 15974
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -56,8 +56,8 @@ Mundane Bow of Decay
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 855900
-- Currency per Tick (avg): 22.3
+- Total Currency: 857250
+- Currency per Tick (avg): 22.32
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
