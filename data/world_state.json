@@ -1,23 +1,23 @@
 {
-  "currency": 857250,
-  "tick": 38407,
+  "currency": 858850,
+  "tick": 38432,
   "mutation_stats": {
-    "attempted": 38407,
-    "success": 15974
+    "attempted": 38432,
+    "success": 15987
   },
   "recent_events": [
-    "MUTATED: 'Echoing Core of the Glacier' evolved to generation 27.",
-    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 9.",
-    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 10.",
-    "MUTATED: 'Resolute Axe of Might' evolved to generation 5.",
-    "MUTATED: 'Echoing Core of the Glacier' evolved to generation 28.",
-    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
-    "STABLE: 'Echoing Core of the Glacier' did not mutate this tick.",
-    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
-    "MUTATED: 'Mundane Focus of Decay' evolved to generation 20.",
-    "MUTATED: 'Echoing Core of the Glacier' evolved to generation 29."
+    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 13.",
+    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 50.",
+    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
+    "MUTATED: 'Mundane Focus of Decay' evolved to generation 22.",
+    "MUTATED: 'Mundane Bow of Decay' evolved to generation 3.",
+    "STABLE: 'Iridescent Shard of Frost' did not mutate this tick.",
+    "STABLE: 'Mundane Bow of Decay' did not mutate this tick.",
+    "MUTATED: 'Nimble Relic of Whispers' evolved to generation 6.",
+    "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
+    "STABLE: 'Cursed Core of Gales' did not mutate this tick."
   ],
-  "created": 468,
-  "avg_lifespan": 35.43449781659391,
-  "archived": 458
+  "created": 469,
+  "avg_lifespan": 35.42265795206974,
+  "archived": 459
 }
