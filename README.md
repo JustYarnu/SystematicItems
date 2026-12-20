@@ -3,30 +3,30 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38457
+38482
 
 ## Oldest Item
 Glacial Spear of Eternity
 
 ## Ecosystem Summary
 - Active Items: 10
-- Average Rarity: 2.33
-- Average Volatility: 0.44
-- Average Durability: 56.75
+- Average Rarity: 2.43
+- Average Volatility: 0.46
+- Average Durability: 52.6
 
 ## Dominant Factions
-- DEX: 0.7
-- Order: 0.4
-- Stability: 0.4
+- DEX: 0.8
+- Order: 0.5
+- Restoration: 0.4
 
 ## Extremes
 - Most Stable Item: Glacial Spear of Eternity
 - Most Volatile Item: Iridescent Shard of Frost
 
 ## Recent Events
-- STABLE: 'Corrosive Blade of Grace' did not mutate this tick.
-- MUTATED: 'Nimble Relic of Whispers' evolved to generation 8.
-- MUTATED: 'Mundane Bow of Decay' evolved to generation 7.
+- STABLE: 'Mundane Bow of Decay' did not mutate this tick.
+- MUTATED: 'Resolute Axe of Might' evolved to generation 10.
+- STABLE: 'Mundane Bow of Decay' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 469
@@ -40,15 +40,15 @@ Glacial Spear of Eternity
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38457
-- Successful Mutations: 16000
+- Mutations Attempted: 38482
+- Successful Mutations: 16009
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
 
 ## Rarity Distribution
-- Common: 6
-- Uncommon: 3
+- Common: 5
+- Uncommon: 4
 - Rare: 1
 - Epic: 0
 - Legendary+: 0
@@ -57,7 +57,7 @@ Glacial Spear of Eternity
 
 ## Economy
 - Total Currency: 858850
-- Currency per Tick (avg): 22.33
+- Currency per Tick (avg): 22.32
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
