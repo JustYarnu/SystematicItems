@@ -2,8 +2,8 @@
   "id": "2124a95f-f3e4-4c40-ace4-1fe5b7bb555e",
   "name": "Mundane Bow of Decay",
   "type": "Ranged",
-  "generation": 3,
-  "damage": 11.5,
+  "generation": 7,
+  "damage": 16.5,
   "damage_type": [
     "Physical",
     "Piercing"
@@ -13,10 +13,10 @@
   "str_mod": 1.1,
   "dex_mod": 1.15,
   "rarity": 1,
-  "durability": 57.4,
+  "durability": 59.5,
   "max_durability": 95.0,
-  "volatility": 0.27000000000000013,
-  "resilience": 0.75,
+  "volatility": 0.36000000000000015,
+  "resilience": 0.7,
   "worth": 100,
   "affinities": {}
 }
