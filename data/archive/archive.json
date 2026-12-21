@@ -12423,5 +12423,30 @@
       "STR": 0.1,
       "Scarceness": 0.2
     }
+  },
+  {
+    "id": "7bceb77f-96c2-4dcf-93ba-13aed7be8310",
+    "name": "Corrosive Blade of Grace",
+    "type": "Sword",
+    "generation": 31,
+    "damage": 28.0,
+    "damage_type": [
+      "Physical",
+      "Acid",
+      "Slashing"
+    ],
+    "crit_damage": 2,
+    "crit_rate": 0.09,
+    "str_mod": 1.2500000000000002,
+    "dex_mod": 1.6000000000000003,
+    "rarity": 2,
+    "durability": -1.0,
+    "max_durability": 79.0,
+    "volatility": 0.6,
+    "resilience": 0.45,
+    "worth": 1650,
+    "affinities": {
+      "DEX": 0.5
+    }
   }
 ]
