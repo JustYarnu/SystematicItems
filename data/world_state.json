@@ -1,23 +1,23 @@
 {
-  "currency": 858850,
-  "tick": 38482,
+  "currency": 862650,
+  "tick": 38507,
   "mutation_stats": {
-    "attempted": 38482,
-    "success": 16009
+    "attempted": 38507,
+    "success": 16017
   },
   "recent_events": [
-    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 27.",
-    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
-    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
-    "MUTATED: 'Iridescent Shard of Frost' evolved to generation 73.",
-    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
-    "MUTATED: 'Resolute Axe of Might' evolved to generation 9.",
-    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 28.",
+    "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
+    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 29.",
     "STABLE: 'Mundane Bow of Decay' did not mutate this tick.",
-    "MUTATED: 'Resolute Axe of Might' evolved to generation 10.",
-    "STABLE: 'Mundane Bow of Decay' did not mutate this tick."
+    "MUTATED: 'Corrosive Blade of Grace' evolved to generation 30.",
+    "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
+    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 51.",
+    "STABLE: 'Mundane Bow of Decay' did not mutate this tick.",
+    "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
+    "STABLE: 'Corrosive Blade of Grace' did not mutate this tick.",
+    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick."
   ],
-  "created": 469,
-  "avg_lifespan": 35.42265795206974,
-  "archived": 459
+  "created": 470,
+  "avg_lifespan": 35.506521739130456,
+  "archived": 460
 }
