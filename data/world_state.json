@@ -1,21 +1,21 @@
 {
   "currency": 864300,
-  "tick": 38582,
+  "tick": 38607,
   "mutation_stats": {
-    "attempted": 38582,
-    "success": 16042
+    "attempted": 38607,
+    "success": 16049
   },
   "recent_events": [
-    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
-    "MUTATED: 'Mundane Bow of Decay' evolved to generation 12.",
-    "MUTATED: 'Glacial Spear of Eternity' evolved to generation 3.",
-    "STABLE: 'Brittle Blade of Stone' did not mutate this tick.",
-    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
-    "MUTATED: 'Mundane Bow of Decay' evolved to generation 13.",
-    "STABLE: 'Fractured Spear of Frost' did not mutate this tick.",
+    "STABLE: 'Cursed Core of Gales' did not mutate this tick.",
+    "STABLE: 'Mundane Bow of Decay' did not mutate this tick.",
+    "MUTATED: 'Cursed Core of Gales' evolved to generation 8.",
+    "MUTATED: 'Nimble Relic of Whispers' evolved to generation 13.",
+    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
     "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
-    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 56.",
-    "MUTATED: 'Mundane Focus of Decay' evolved to generation 27."
+    "STABLE: 'Fractured Spear of Frost' did not mutate this tick.",
+    "MUTATED: 'Mundane Focus of Decay' evolved to generation 29.",
+    "STABLE: 'Fractured Spear of Frost' did not mutate this tick.",
+    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick."
   ],
   "created": 471,
   "avg_lifespan": 35.49674620390458,

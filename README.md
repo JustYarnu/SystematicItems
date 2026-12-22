@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38582
+38607
 
 ## Oldest Item
 Fractured Spear of Frost
@@ -11,8 +11,8 @@ Fractured Spear of Frost
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.53
-- Average Volatility: 0.39
-- Average Durability: 59.26
+- Average Volatility: 0.4
+- Average Durability: 55.95
 
 ## Dominant Factions
 - Stability: 0.4
@@ -21,12 +21,12 @@ Fractured Spear of Frost
 
 ## Extremes
 - Most Stable Item: Brittle Blade of Stone
-- Most Volatile Item: Mundane Focus of Decay
+- Most Volatile Item: Mundane Edge of Echoes
 
 ## Recent Events
-- STABLE: 'Resolute Axe of Might' did not mutate this tick.
-- MUTATED: 'Mundane Edge of Echoes' evolved to generation 56.
-- MUTATED: 'Mundane Focus of Decay' evolved to generation 27.
+- MUTATED: 'Mundane Focus of Decay' evolved to generation 29.
+- STABLE: 'Fractured Spear of Frost' did not mutate this tick.
+- STABLE: 'Zealous Relic of Whispers' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 471
@@ -40,8 +40,8 @@ Fractured Spear of Frost
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38582
-- Successful Mutations: 16042
+- Mutations Attempted: 38607
+- Successful Mutations: 16049
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Fractured Spear of Frost
 
 ## Economy
 - Total Currency: 864300
-- Currency per Tick (avg): 22.4
+- Currency per Tick (avg): 22.39
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
