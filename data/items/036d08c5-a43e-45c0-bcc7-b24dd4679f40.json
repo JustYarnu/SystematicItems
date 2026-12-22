@@ -2,7 +2,7 @@
   "id": "036d08c5-a43e-45c0-bcc7-b24dd4679f40",
   "name": "Mundane Focus of Decay",
   "type": "Focus",
-  "generation": 25,
+  "generation": 27,
   "damage": 16.0,
   "damage_type": [
     "Physical",
@@ -11,11 +11,11 @@
   "crit_damage": 2,
   "crit_rate": 0.01,
   "str_mod": 1.2000000000000002,
-  "dex_mod": 1.35,
+  "dex_mod": 1.4500000000000002,
   "rarity": 2,
-  "durability": 55.099999999999994,
+  "durability": 48.599999999999994,
   "max_durability": 99.0,
-  "volatility": 0.62,
+  "volatility": 0.58,
   "resilience": 0.7,
   "worth": 100,
   "affinities": {}

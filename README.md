@@ -3,16 +3,16 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38557
+38582
 
 ## Oldest Item
-Glacial Spear of Eternity
+Fractured Spear of Frost
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.53
 - Average Volatility: 0.39
-- Average Durability: 61.04
+- Average Durability: 59.26
 
 ## Dominant Factions
 - Stability: 0.4
@@ -24,9 +24,9 @@ Glacial Spear of Eternity
 - Most Volatile Item: Mundane Focus of Decay
 
 ## Recent Events
-- STABLE: 'Cursed Core of Gales' did not mutate this tick.
-- STABLE: 'Brittle Blade of Stone' did not mutate this tick.
-- STABLE: 'Zealous Relic of Whispers' did not mutate this tick.
+- STABLE: 'Resolute Axe of Might' did not mutate this tick.
+- MUTATED: 'Mundane Edge of Echoes' evolved to generation 56.
+- MUTATED: 'Mundane Focus of Decay' evolved to generation 27.
 
 ## Lifecycle Stats
 - Items Created: 471
@@ -40,8 +40,8 @@ Glacial Spear of Eternity
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38557
-- Successful Mutations: 16030
+- Mutations Attempted: 38582
+- Successful Mutations: 16042
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Glacial Spear of Eternity
 
 ## Economy
 - Total Currency: 864300
-- Currency per Tick (avg): 22.42
+- Currency per Tick (avg): 22.4
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
