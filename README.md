@@ -3,16 +3,16 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38657
+38682
 
 ## Oldest Item
-Brittle Blade of Stone
+Fractured Spear of Frost
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.53
 - Average Volatility: 0.44
-- Average Durability: 54.61
+- Average Durability: 50.94
 
 ## Dominant Factions
 - Order: 0.6
@@ -21,12 +21,12 @@ Brittle Blade of Stone
 
 ## Extremes
 - Most Stable Item: Brittle Blade of Stone
-- Most Volatile Item: Mundane Edge of Echoes
+- Most Volatile Item: Mundane Focus of Decay
 
 ## Recent Events
-- MUTATED: 'Mundane Bow of Decay' evolved to generation 16.
-- MUTATED: 'Mundane Bow of Decay' evolved to generation 17.
-- STABLE: 'Resolute Axe of Might' did not mutate this tick.
+- MUTATED: 'Cursed Core of Gales' evolved to generation 11.
+- MUTATED: 'Brittle Blade of Stone' evolved to generation 6.
+- MUTATED: 'Mundane Focus of Decay' evolved to generation 33.
 
 ## Lifecycle Stats
 - Items Created: 471
@@ -40,8 +40,8 @@ Brittle Blade of Stone
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38657
-- Successful Mutations: 16068
+- Mutations Attempted: 38682
+- Successful Mutations: 16083
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Brittle Blade of Stone
 
 ## Economy
 - Total Currency: 864300
-- Currency per Tick (avg): 22.36
+- Currency per Tick (avg): 22.34
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
