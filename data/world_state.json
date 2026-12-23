@@ -1,21 +1,21 @@
 {
   "currency": 864300,
-  "tick": 38707,
+  "tick": 38732,
   "mutation_stats": {
-    "attempted": 38707,
-    "success": 16093
+    "attempted": 38732,
+    "success": 16107
   },
   "recent_events": [
-    "STABLE: 'Cursed Core of Gales' did not mutate this tick.",
-    "MUTATED: 'Glacial Spear of Eternity' evolved to generation 5.",
-    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 63.",
-    "MUTATED: 'Zealous Relic of Whispers' evolved to generation 20.",
-    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
-    "MUTATED: 'Fractured Spear of Frost' evolved to generation 6.",
-    "MUTATED: 'Mundane Bow of Decay' evolved to generation 20.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "MUTATED: 'Nimble Relic of Whispers' evolved to generation 20.",
+    "MUTATED: 'Mundane Focus of Decay' evolved to generation 37.",
+    "STABLE: 'Mundane Bow of Decay' did not mutate this tick.",
+    "MUTATED: 'Cursed Core of Gales' evolved to generation 12.",
+    "MUTATED: 'Nimble Relic of Whispers' evolved to generation 21.",
+    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
     "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
-    "STABLE: 'Zealous Relic of Whispers' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick."
+    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
+    "MUTATED: 'Resolute Axe of Might' evolved to generation 18."
   ],
   "created": 471,
   "avg_lifespan": 35.49674620390458,
