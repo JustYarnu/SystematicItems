@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38832
+38857
 
 ## Oldest Item
 Blessed Blade of Eternity
@@ -11,12 +11,12 @@ Blessed Blade of Eternity
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.68
-- Average Volatility: 0.43
-- Average Durability: 43.89
+- Average Volatility: 0.42
+- Average Durability: 40.94
 
 ## Dominant Factions
+- Order: 0.6
 - STR: 0.5
-- Order: 0.5
 - Stability: 0.5
 
 ## Extremes
@@ -24,9 +24,9 @@ Blessed Blade of Eternity
 - Most Volatile Item: Mundane Focus of Decay
 
 ## Recent Events
-- MUTATED: 'Mundane Bow of Decay' evolved to generation 26.
-- MUTATED: 'Zealous Relic of Whispers' evolved to generation 32.
-- REPLACED WITH: 'Blessed Blade of Eternity' (76a90934-c39d-47e0-8ce4-0126b79e065a)
+- STABLE: 'Brittle Blade of Stone' did not mutate this tick.
+- MUTATED: 'Cursed Core of Gales' evolved to generation 19.
+- MUTATED: 'Resolute Axe of Might' evolved to generation 21.
 
 ## Lifecycle Stats
 - Items Created: 472
@@ -40,8 +40,8 @@ Blessed Blade of Eternity
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38832
-- Successful Mutations: 16151
+- Mutations Attempted: 38857
+- Successful Mutations: 16166
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Blessed Blade of Eternity
 
 ## Economy
 - Total Currency: 866000
-- Currency per Tick (avg): 22.3
-- Recent Gains: 1700
+- Currency per Tick (avg): 22.29
+- Recent Gains: 0
 
 ![CPT](assets/cpt.png)

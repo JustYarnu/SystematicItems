@@ -2,7 +2,7 @@
   "id": "c1abc3e9-9bda-4bff-a3b0-686affac8320",
   "name": "Nimble Relic of Whispers",
   "type": "Artifact",
-  "generation": 23,
+  "generation": 24,
   "damage": 21.0,
   "damage_type": [
     "Physical",
@@ -14,10 +14,10 @@
   "str_mod": 1.4000000000000004,
   "dex_mod": 1.4700000000000002,
   "rarity": 2.5,
-  "durability": 47.16000000000001,
+  "durability": 42.31000000000001,
   "max_durability": 102.0,
-  "volatility": 0.41000000000000036,
-  "resilience": 0.68,
+  "volatility": 0.5000000000000003,
+  "resilience": 0.63,
   "worth": 100,
   "affinities": {
     "Scarceness": 0.1
