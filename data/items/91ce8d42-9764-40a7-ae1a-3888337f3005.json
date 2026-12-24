@@ -2,7 +2,7 @@
   "id": "91ce8d42-9764-40a7-ae1a-3888337f3005",
   "name": "Glacial Spear of Eternity",
   "type": "Polearm",
-  "generation": 10,
+  "generation": 12,
   "damage": 10.0,
   "damage_type": [
     "Physical",
@@ -14,9 +14,9 @@
   "str_mod": 1.1,
   "dex_mod": 1.2000000000000002,
   "rarity": 3.0,
-  "durability": 47.15969937597356,
+  "durability": 46.71819562604568,
   "max_durability": 159.6240625180289,
-  "volatility": 0.34000000000000025,
+  "volatility": 0.3100000000000003,
   "resilience": 0.7792481250360577,
   "worth": 100,
   "affinities": {
