@@ -2,8 +2,8 @@
   "id": "b652aafe-fe90-4fcc-89dc-55f1328d9bb8",
   "name": "Resolute Axe of Might",
   "type": "HeavyWeapon",
-  "generation": 24,
-  "damage": 15.5,
+  "generation": 25,
+  "damage": 20.5,
   "damage_type": [
     "Physical",
     "Slashing"
@@ -11,11 +11,11 @@
   "crit_damage": 2,
   "crit_rate": 0.060000000000000005,
   "str_mod": 1.5,
-  "dex_mod": 1.3000000000000003,
+  "dex_mod": 1.2000000000000002,
   "rarity": 1,
-  "durability": 44.2,
+  "durability": 39.95,
   "max_durability": 125.0,
-  "volatility": 0.40000000000000047,
+  "volatility": 0.4100000000000005,
   "resilience": 0.75,
   "worth": 100,
   "affinities": {
