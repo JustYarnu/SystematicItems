@@ -1,21 +1,21 @@
 {
   "currency": 866000,
-  "tick": 38932,
+  "tick": 38957,
   "mutation_stats": {
-    "attempted": 38932,
-    "success": 16190
+    "attempted": 38957,
+    "success": 16198
   },
   "recent_events": [
     "STABLE: 'Blessed Blade of Eternity' did not mutate this tick.",
+    "MUTATED: 'Glacial Spear of Eternity' evolved to generation 19.",
+    "MUTATED: 'Fractured Spear of Frost' evolved to generation 20.",
     "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
+    "STABLE: 'Cursed Core of Gales' did not mutate this tick.",
     "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
-    "STABLE: 'Brittle Blade of Stone' did not mutate this tick.",
-    "MUTATED: 'Fractured Spear of Frost' evolved to generation 17.",
-    "MUTATED: 'Fractured Spear of Frost' evolved to generation 18.",
-    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
-    "MUTATED: 'Glacial Spear of Eternity' evolved to generation 18.",
-    "STABLE: 'Brittle Blade of Stone' did not mutate this tick.",
-    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick."
+    "STABLE: 'Cursed Core of Gales' did not mutate this tick.",
+    "STABLE: 'Blessed Blade of Eternity' did not mutate this tick.",
+    "MUTATED: 'Mundane Edge of Echoes' evolved to generation 74.",
+    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick."
   ],
   "created": 472,
   "avg_lifespan": 35.489177489177514,
