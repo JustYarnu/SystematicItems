@@ -1,23 +1,23 @@
 {
-  "currency": 866000,
-  "tick": 39007,
+  "currency": 867550,
+  "tick": 39032,
   "mutation_stats": {
-    "attempted": 39007,
-    "success": 16222
+    "attempted": 39032,
+    "success": 16236
   },
   "recent_events": [
-    "MUTATED: 'Glacial Spear of Eternity' evolved to generation 21.",
-    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
-    "STABLE: 'Cursed Core of Gales' did not mutate this tick.",
-    "MUTATED: 'Brittle Blade of Stone' evolved to generation 11.",
-    "STABLE: 'Mundane Bow of Decay' did not mutate this tick.",
+    "REPLACED WITH: 'Stormcharged Rapier of Embers' (cbbcdbc1-f5cb-48fd-8fdc-e73bf7ac4a5d)",
+    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
+    "STABLE: 'Blessed Blade of Eternity' did not mutate this tick.",
+    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
+    "STABLE: 'Mundane Focus of Decay' did not mutate this tick.",
     "STABLE: 'Resolute Axe of Might' did not mutate this tick.",
-    "MUTATED: 'Mundane Focus of Decay' evolved to generation 48.",
-    "MUTATED: 'Resolute Axe of Might' evolved to generation 28.",
-    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
-    "STABLE: 'Resolute Axe of Might' did not mutate this tick."
+    "MUTATED: 'Brittle Blade of Stone' evolved to generation 12.",
+    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
+    "MUTATED: 'Blessed Blade of Eternity' evolved to generation 5.",
+    "MUTATED: 'Glacial Spear of Eternity' evolved to generation 23."
   ],
-  "created": 472,
-  "avg_lifespan": 35.489177489177514,
-  "archived": 462
+  "created": 473,
+  "avg_lifespan": 35.47516198704106,
+  "archived": 463
 }
