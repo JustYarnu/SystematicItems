@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-38982
+39007
 
 ## Oldest Item
 Blessed Blade of Eternity
@@ -12,21 +12,21 @@ Blessed Blade of Eternity
 - Active Items: 10
 - Average Rarity: 1.78
 - Average Volatility: 0.47
-- Average Durability: 29.2
+- Average Durability: 24.98
 
 ## Dominant Factions
 - STR: 0.8
 - Order: 0.8
-- Stability: 0.5
+- DEX: 0.6
 
 ## Extremes
 - Most Stable Item: Blessed Blade of Eternity
-- Most Volatile Item: Fractured Spear of Frost
+- Most Volatile Item: Mundane Focus of Decay
 
 ## Recent Events
-- STABLE: 'Fractured Spear of Frost' did not mutate this tick.
-- STABLE: 'Fractured Spear of Frost' did not mutate this tick.
-- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
+- MUTATED: 'Resolute Axe of Might' evolved to generation 28.
+- STABLE: 'Nimble Relic of Whispers' did not mutate this tick.
+- STABLE: 'Resolute Axe of Might' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 472
@@ -40,8 +40,8 @@ Blessed Blade of Eternity
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 38982
-- Successful Mutations: 16209
+- Mutations Attempted: 39007
+- Successful Mutations: 16222
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Blessed Blade of Eternity
 
 ## Economy
 - Total Currency: 866000
-- Currency per Tick (avg): 22.22
+- Currency per Tick (avg): 22.2
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)

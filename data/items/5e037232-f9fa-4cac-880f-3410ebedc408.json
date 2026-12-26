@@ -2,8 +2,8 @@
   "id": "5e037232-f9fa-4cac-880f-3410ebedc408",
   "name": "Cursed Core of Gales",
   "type": "Artifact",
-  "generation": 23,
-  "damage": 14.5,
+  "generation": 26,
+  "damage": 19.5,
   "damage_type": [
     "Physical",
     "Sonic"
@@ -11,16 +11,16 @@
   "crit_damage": 2,
   "crit_rate": 0.060000000000000005,
   "str_mod": 1.3000000000000003,
-  "dex_mod": 1.18,
+  "dex_mod": 1.0799999999999998,
   "rarity": 1,
-  "durability": 22.23000000000001,
+  "durability": 11.580000000000013,
   "max_durability": 125.0,
-  "volatility": 0.52,
-  "resilience": 0.66,
+  "volatility": 0.56,
+  "resilience": 0.61,
   "worth": 100,
   "affinities": {
     "STR": 0.1,
     "Stability": 0.2,
-    "Chaos": 0.1
+    "Chaos": 0.2
   }
 }
