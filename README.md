@@ -3,34 +3,34 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39032
+39057
 
 ## Oldest Item
-Stormcharged Rapier of Embers
+Gilded Axe of Frost
 
 ## Ecosystem Summary
 - Active Items: 10
-- Average Rarity: 1.78
-- Average Volatility: 0.47
-- Average Durability: 34.29
+- Average Rarity: 1.83
+- Average Volatility: 0.44
+- Average Durability: 41.68
 
 ## Dominant Factions
-- Order: 0.8
-- STR: 0.7
+- Order: 0.7
 - DEX: 0.7
+- STR: 0.6
 
 ## Extremes
-- Most Stable Item: Blessed Blade of Eternity
-- Most Volatile Item: Mundane Focus of Decay
+- Most Stable Item: Gilded Axe of Frost
+- Most Volatile Item: Nimble Relic of Whispers
 
 ## Recent Events
-- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
-- MUTATED: 'Blessed Blade of Eternity' evolved to generation 5.
-- MUTATED: 'Glacial Spear of Eternity' evolved to generation 23.
+- STABLE: 'Mundane Bow of Decay' did not mutate this tick.
+- STABLE: 'Gilded Axe of Frost' did not mutate this tick.
+- MUTATED: 'Glacial Spear of Eternity' evolved to generation 24.
 
 ## Lifecycle Stats
-- Items Created: 473
-- Items Archived: 463
+- Items Created: 474
+- Items Archived: 464
 - Avg Lifespan (ticks): 35.5
 
 ### Distribution chart
@@ -40,8 +40,8 @@ Stormcharged Rapier of Embers
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39032
-- Successful Mutations: 16236
+- Mutations Attempted: 39057
+- Successful Mutations: 16248
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -56,8 +56,8 @@ Stormcharged Rapier of Embers
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 867550
-- Currency per Tick (avg): 22.23
+- Total Currency: 870150
+- Currency per Tick (avg): 22.28
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)

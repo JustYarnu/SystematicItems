@@ -12502,5 +12502,32 @@
       "Chaos": 0.2,
       "Restoration": 0.1
     }
+  },
+  {
+    "id": "036d08c5-a43e-45c0-bcc7-b24dd4679f40",
+    "name": "Mundane Focus of Decay",
+    "type": "Focus",
+    "generation": 50,
+    "damage": 29.0,
+    "damage_type": [
+      "Physical",
+      "Magic"
+    ],
+    "crit_damage": 3.0,
+    "crit_rate": 0.060000000000000005,
+    "str_mod": 1.4000000000000004,
+    "dex_mod": 1.35,
+    "rarity": 2,
+    "durability": -0.2100000000000084,
+    "max_durability": 105.0,
+    "volatility": 0.6,
+    "resilience": 0.7999999999999999,
+    "worth": 2600,
+    "affinities": {
+      "STR": 0.1,
+      "Chaos": 0.1,
+      "Scarceness": 0.1,
+      "Order": 0.1
+    }
   }
 ]
