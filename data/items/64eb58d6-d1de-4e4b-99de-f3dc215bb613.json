@@ -2,7 +2,7 @@
   "id": "64eb58d6-d1de-4e4b-99de-f3dc215bb613",
   "name": "Fractured Spear of Frost",
   "type": "Polearm",
-  "generation": 24,
+  "generation": 25,
   "damage": 21.5,
   "damage_type": [
     "Physical",
@@ -14,9 +14,9 @@
   "str_mod": 1.2000000000000002,
   "dex_mod": 0.9,
   "rarity": 2,
-  "durability": 13.010000000000002,
+  "durability": 8.530000000000001,
   "max_durability": 122.0,
-  "volatility": 0.44999999999999996,
+  "volatility": 0.43999999999999995,
   "resilience": 0.7999999999999999,
   "worth": 100,
   "affinities": {
