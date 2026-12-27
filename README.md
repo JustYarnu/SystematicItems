@@ -3,34 +3,34 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39082
+39107
 
 ## Oldest Item
-Gilded Axe of Frost
+Glacial Spear of Embers
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.83
-- Average Volatility: 0.44
-- Average Durability: 37.71
+- Average Volatility: 0.39
+- Average Durability: 44.84
 
 ## Dominant Factions
-- Order: 0.7
+- DEX: 0.8
 - STR: 0.7
-- DEX: 0.7
+- Order: 0.5
 
 ## Extremes
 - Most Stable Item: Gilded Axe of Frost
 - Most Volatile Item: Nimble Relic of Whispers
 
 ## Recent Events
-- STABLE: 'Gilded Axe of Frost' did not mutate this tick.
-- STABLE: 'Blessed Blade of Eternity' did not mutate this tick.
-- MUTATED: 'Mundane Bow of Decay' evolved to generation 37.
+- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
+- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
+- STABLE: 'Glacial Spear of Embers' did not mutate this tick.
 
 ## Lifecycle Stats
-- Items Created: 474
-- Items Archived: 464
+- Items Created: 475
+- Items Archived: 465
 - Avg Lifespan (ticks): 35.5
 
 ### Distribution chart
@@ -40,8 +40,8 @@ Gilded Axe of Frost
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39082
-- Successful Mutations: 16259
+- Mutations Attempted: 39107
+- Successful Mutations: 16269
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -56,8 +56,8 @@ Gilded Axe of Frost
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 870150
-- Currency per Tick (avg): 22.26
+- Total Currency: 872150
+- Currency per Tick (avg): 22.3
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
