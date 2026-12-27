@@ -2,7 +2,7 @@
   "id": "464b02d5-fe27-421f-a82a-1b2eb87147b6",
   "name": "Brittle Blade of Stone",
   "type": "Sword",
-  "generation": 17,
+  "generation": 18,
   "damage": 32.0,
   "damage_type": [
     "Physical",
@@ -13,10 +13,12 @@
   "str_mod": 1.2500000000000002,
   "dex_mod": 1.2500000000000002,
   "rarity": 1,
-  "durability": 12.159999999999993,
+  "durability": 6.159999999999993,
   "max_durability": 119.0,
-  "volatility": 0.3300000000000003,
+  "volatility": 0.37000000000000033,
   "resilience": 0.75,
   "worth": 100,
-  "affinities": {}
+  "affinities": {
+    "STR": 0.1
+  }
 }

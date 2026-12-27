@@ -1,23 +1,23 @@
 {
-  "currency": 872150,
-  "tick": 39107,
+  "currency": 873650,
+  "tick": 39132,
   "mutation_stats": {
-    "attempted": 39107,
-    "success": 16269
+    "attempted": 39132,
+    "success": 16277
   },
   "recent_events": [
+    "STABLE: 'Searing Blade of Blight' did not mutate this tick.",
+    "STABLE: 'Nimble Relic of Whispers' did not mutate this tick.",
+    "MUTATED: 'Nimble Relic of Whispers' evolved to generation 33.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "STABLE: 'Blessed Blade of Eternity' did not mutate this tick.",
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick.",
+    "MUTATED: 'Gilded Axe of Frost' evolved to generation 3.",
+    "MUTATED: 'Brittle Blade of Stone' evolved to generation 18.",
     "STABLE: 'Brittle Blade of Stone' did not mutate this tick.",
-    "STABLE: 'Blessed Blade of Eternity' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Embers' did not mutate this tick.",
-    "STABLE: 'Blessed Blade of Eternity' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Embers' did not mutate this tick.",
-    "MUTATED: 'Nimble Relic of Whispers' evolved to generation 32.",
-    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
-    "STABLE: 'Glacial Spear of Embers' did not mutate this tick."
+    "STABLE: 'Mundane Edge of Echoes' did not mutate this tick."
   ],
-  "created": 475,
-  "avg_lifespan": 35.51182795698927,
-  "archived": 465
+  "created": 476,
+  "avg_lifespan": 35.49570815450646,
+  "archived": 466
 }

@@ -3,34 +3,34 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39107
+39132
 
 ## Oldest Item
-Glacial Spear of Embers
+Searing Blade of Blight
 
 ## Ecosystem Summary
 - Active Items: 10
-- Average Rarity: 1.83
-- Average Volatility: 0.39
-- Average Durability: 44.84
+- Average Rarity: 1.73
+- Average Volatility: 0.38
+- Average Durability: 51.29
 
 ## Dominant Factions
-- DEX: 0.8
-- STR: 0.7
-- Order: 0.5
+- DEX: 0.9
+- STR: 0.6
+- Order: 0.3
 
 ## Extremes
 - Most Stable Item: Gilded Axe of Frost
 - Most Volatile Item: Nimble Relic of Whispers
 
 ## Recent Events
-- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
-- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
-- STABLE: 'Glacial Spear of Embers' did not mutate this tick.
+- MUTATED: 'Brittle Blade of Stone' evolved to generation 18.
+- STABLE: 'Brittle Blade of Stone' did not mutate this tick.
+- STABLE: 'Mundane Edge of Echoes' did not mutate this tick.
 
 ## Lifecycle Stats
-- Items Created: 475
-- Items Archived: 465
+- Items Created: 476
+- Items Archived: 466
 - Avg Lifespan (ticks): 35.5
 
 ### Distribution chart
@@ -40,15 +40,15 @@ Glacial Spear of Embers
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39107
-- Successful Mutations: 16269
+- Mutations Attempted: 39132
+- Successful Mutations: 16277
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
 
 ## Rarity Distribution
-- Common: 5
-- Uncommon: 5
+- Common: 6
+- Uncommon: 4
 - Rare: 0
 - Epic: 0
 - Legendary+: 0
@@ -56,8 +56,8 @@ Glacial Spear of Embers
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 872150
-- Currency per Tick (avg): 22.3
+- Total Currency: 873650
+- Currency per Tick (avg): 22.33
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
