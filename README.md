@@ -3,20 +3,20 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39157
+39182
 
 ## Oldest Item
-Searing Blade of Blight
+Titanic Spear of the Glacier
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.58
-- Average Volatility: 0.35
-- Average Durability: 60.35
+- Average Volatility: 0.38
+- Average Durability: 57.77
 
 ## Dominant Factions
 - DEX: 0.8
-- STR: 0.6
+- STR: 0.7
 - Order: 0.3
 
 ## Extremes
@@ -24,9 +24,9 @@ Searing Blade of Blight
 - Most Volatile Item: Mundane Edge of Echoes
 
 ## Recent Events
-- STABLE: 'Resolute Axe of Might' did not mutate this tick.
-- STABLE: 'Gilded Axe of Frost' did not mutate this tick.
-- STABLE: 'Mundane Edge of Echoes' did not mutate this tick.
+- MUTATED: 'Glacial Spear of Embers' evolved to generation 8.
+- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
+- STABLE: 'Brittle Blade of Stone' did not mutate this tick.
 
 ## Lifecycle Stats
 - Items Created: 477
@@ -40,8 +40,8 @@ Searing Blade of Blight
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39157
-- Successful Mutations: 16286
+- Mutations Attempted: 39182
+- Successful Mutations: 16296
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Searing Blade of Blight
 
 ## Economy
 - Total Currency: 875450
-- Currency per Tick (avg): 22.36
+- Currency per Tick (avg): 22.34
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
