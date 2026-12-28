@@ -1,0 +1,23 @@
+{
+  "id": "6f8faa86-bfbd-49b4-b5aa-d838e8dea891",
+  "name": "Searing Rapier of Iron",
+  "type": "Generic",
+  "generation": 1,
+  "damage": 20.0,
+  "damage_type": [
+    "Physical",
+    "Fire",
+    "Piercing"
+  ],
+  "crit_damage": 2,
+  "crit_rate": 0.01,
+  "str_mod": 1.0,
+  "dex_mod": 1.1,
+  "rarity": 1,
+  "durability": 100.0,
+  "max_durability": 125.0,
+  "volatility": 0.2,
+  "resilience": 0.7,
+  "worth": 100,
+  "affinities": {}
+}

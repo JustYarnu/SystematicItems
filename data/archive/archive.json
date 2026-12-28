@@ -12607,5 +12607,32 @@
       "Scarceness": 0.1,
       "DEX": 0.2
     }
+  },
+  {
+    "id": "ad8146cb-2b5d-47d0-9432-455fda942b79",
+    "name": "Mundane Edge of Echoes",
+    "type": "Sword",
+    "generation": 89,
+    "damage": 36.0,
+    "damage_type": [
+      "Physical"
+    ],
+    "crit_damage": 2.5,
+    "crit_rate": 0.0775702324650746,
+    "str_mod": 1.4000000000000004,
+    "dex_mod": 2.150000000000001,
+    "rarity": 2.3,
+    "durability": -1.0,
+    "max_durability": 108.0,
+    "volatility": 0.5989255811626866,
+    "resilience": 0.6689255811626864,
+    "worth": 4550,
+    "affinities": {
+      "DEX": 0.7,
+      "Stability": 0.1,
+      "STR": 0.4,
+      "Order": 0.2,
+      "Chaos": 0.1
+    }
   }
 ]

@@ -3,35 +3,35 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39182
+39207
 
 ## Oldest Item
-Titanic Spear of the Glacier
+Searing Rapier of Iron
 
 ## Ecosystem Summary
 - Active Items: 10
-- Average Rarity: 1.58
-- Average Volatility: 0.38
-- Average Durability: 57.77
+- Average Rarity: 1.55
+- Average Volatility: 0.34
+- Average Durability: 63.25
 
 ## Dominant Factions
-- DEX: 0.8
-- STR: 0.7
-- Order: 0.3
+- STR: 0.3
+- Restoration: 0.3
+- Order: 0.2
 
 ## Extremes
 - Most Stable Item: Titanic Spear of the Glacier
-- Most Volatile Item: Mundane Edge of Echoes
+- Most Volatile Item: Glacial Spear of Eternity
 
 ## Recent Events
-- MUTATED: 'Glacial Spear of Embers' evolved to generation 8.
-- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
-- STABLE: 'Brittle Blade of Stone' did not mutate this tick.
+- STABLE: 'Glacial Spear of Embers' did not mutate this tick.
+- STABLE: 'Stormcharged Rapier of Embers' did not mutate this tick.
+- MUTATED: 'Stormcharged Rapier of Embers' evolved to generation 13.
 
 ## Lifecycle Stats
-- Items Created: 477
-- Items Archived: 467
-- Avg Lifespan (ticks): 35.5
+- Items Created: 478
+- Items Archived: 468
+- Avg Lifespan (ticks): 35.6
 
 ### Distribution chart
 ![Lifespan Dist](assets/lifespan_dist.png)
@@ -40,8 +40,8 @@ Titanic Spear of the Glacier
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39182
-- Successful Mutations: 16296
+- Mutations Attempted: 39207
+- Successful Mutations: 16307
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -56,8 +56,8 @@ Titanic Spear of the Glacier
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 875450
-- Currency per Tick (avg): 22.34
+- Total Currency: 880000
+- Currency per Tick (avg): 22.44
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
