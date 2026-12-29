@@ -2,7 +2,7 @@
   "id": "6f8faa86-bfbd-49b4-b5aa-d838e8dea891",
   "name": "Searing Rapier of Iron",
   "type": "Generic",
-  "generation": 2,
+  "generation": 3,
   "damage": 21.5,
   "damage_type": [
     "Physical",
@@ -14,10 +14,10 @@
   "str_mod": 1.1,
   "dex_mod": 1.1,
   "rarity": 1,
-  "durability": 85.8,
+  "durability": 82.05,
   "max_durability": 125.0,
-  "volatility": 0.3100000000000001,
-  "resilience": 0.7,
+  "volatility": 0.3200000000000001,
+  "resilience": 0.75,
   "worth": 100,
   "affinities": {}
 }
