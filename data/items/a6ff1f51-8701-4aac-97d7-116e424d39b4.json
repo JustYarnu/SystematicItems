@@ -2,7 +2,7 @@
   "id": "a6ff1f51-8701-4aac-97d7-116e424d39b4",
   "name": "Vampiric Spear of Carnage",
   "type": "Polearm",
-  "generation": 1,
+  "generation": 2,
   "damage": 29.0,
   "damage_type": [
     "Physical",
@@ -14,9 +14,9 @@
   "str_mod": 1.25,
   "dex_mod": 1.0,
   "rarity": 1,
-  "durability": 100.0,
+  "durability": 93.0,
   "max_durability": 100.0,
-  "volatility": 0.35,
+  "volatility": 0.3,
   "resilience": 0.5,
   "worth": 100,
   "affinities": {}

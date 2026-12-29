@@ -3,30 +3,30 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39257
+39282
 
 ## Oldest Item
-Vampiric Spear of Carnage
+Searing Rapier of Iron
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.7
 - Average Volatility: 0.38
-- Average Durability: 82.54
+- Average Durability: 79.29
 
 ## Dominant Factions
+- Scarceness: 0.3
 - STR: 0.2
-- Scarceness: 0.1
-- Restoration: 0.1
+- Chaos: 0.1
 
 ## Extremes
 - Most Stable Item: Titanic Spear of the Glacier
-- Most Volatile Item: Eldritch Spear of Mirage
+- Most Volatile Item: Glacial Spear of Eternity
 
 ## Recent Events
-- STABLE: 'Glacial Spear of Eternity' did not mutate this tick.
 - STABLE: 'Searing Rapier of Iron' did not mutate this tick.
-- MUTATED: 'Blessed Blade of Eternity' evolved to generation 10.
+- MUTATED: 'Blessed Blade of Eternity' evolved to generation 13.
+- MUTATED: 'Glacial Spear of Eternity' evolved to generation 36.
 
 ## Lifecycle Stats
 - Items Created: 480
@@ -40,8 +40,8 @@ Vampiric Spear of Carnage
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39257
-- Successful Mutations: 16320
+- Mutations Attempted: 39282
+- Successful Mutations: 16332
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Vampiric Spear of Carnage
 
 ## Economy
 - Total Currency: 882900
-- Currency per Tick (avg): 22.49
+- Currency per Tick (avg): 22.48
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
