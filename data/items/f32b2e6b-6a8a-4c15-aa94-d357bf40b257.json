@@ -2,7 +2,7 @@
   "id": "f32b2e6b-6a8a-4c15-aa94-d357bf40b257",
   "name": "Gilded Axe of Frost",
   "type": "HeavyWeapon",
-  "generation": 6,
+  "generation": 8,
   "damage": 10.0,
   "damage_type": [
     "Physical",
@@ -14,10 +14,12 @@
   "str_mod": 1.15,
   "dex_mod": 1.25,
   "rarity": 2.5,
-  "durability": 72.4,
+  "durability": 65.55000000000001,
   "max_durability": 115.0,
-  "volatility": 0.3300000000000003,
-  "resilience": 0.6799999999999999,
+  "volatility": 0.4200000000000003,
+  "resilience": 0.6299999999999999,
   "worth": 100,
-  "affinities": {}
+  "affinities": {
+    "Stability": 0.1
+  }
 }

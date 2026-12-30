@@ -2,7 +2,7 @@
   "id": "76a90934-c39d-47e0-8ce4-0126b79e065a",
   "name": "Blessed Blade of Eternity",
   "type": "Sword",
-  "generation": 14,
+  "generation": 17,
   "damage": 13.0,
   "damage_type": [
     "Physical",
@@ -13,14 +13,14 @@
   "str_mod": 1.05,
   "dex_mod": 1.3,
   "rarity": 3.0,
-  "durability": 57.06624062518028,
+  "durability": 58.06624062518028,
   "max_durability": 164.6240625180289,
-  "volatility": 0.3400000000000003,
+  "volatility": 0.23000000000000032,
   "resilience": 0.8292481250360577,
   "worth": 100,
   "affinities": {
     "Restoration": 0.1,
     "Stability": 0.1,
-    "Scarceness": 0.1
+    "Scarceness": 0.2
   }
 }
