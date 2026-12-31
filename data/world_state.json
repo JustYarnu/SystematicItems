@@ -1,21 +1,21 @@
 {
   "currency": 882900,
-  "tick": 39432,
+  "tick": 39457,
   "mutation_stats": {
-    "attempted": 39432,
-    "success": 16399
+    "attempted": 39457,
+    "success": 16407
   },
   "recent_events": [
-    "STABLE: 'Gilded Axe of Frost' did not mutate this tick.",
-    "MUTATED: 'Vampiric Spear of Carnage' evolved to generation 10.",
-    "MUTATED: 'Searing Blade of Blight' evolved to generation 10.",
-    "MUTATED: 'Gilded Axe of Frost' evolved to generation 11.",
-    "STABLE: 'Glacial Spear of Embers' did not mutate this tick.",
-    "MUTATED: 'Glacial Spear of Eternity' evolved to generation 42.",
-    "MUTATED: 'Stormcharged Rapier of Embers' evolved to generation 24.",
-    "MUTATED: 'Searing Rapier of Iron' evolved to generation 5.",
-    "MUTATED: 'Vampiric Spear of Carnage' evolved to generation 11.",
-    "MUTATED: 'Gilded Axe of Frost' evolved to generation 12."
+    "STABLE: 'Searing Blade of Blight' did not mutate this tick.",
+    "MUTATED: 'Eldritch Spear of Mirage' evolved to generation 16.",
+    "STABLE: 'Searing Rapier of Iron' did not mutate this tick.",
+    "MUTATED: 'Vampiric Spear of Carnage' evolved to generation 12.",
+    "STABLE: 'Searing Rapier of Iron' did not mutate this tick.",
+    "STABLE: 'Eldritch Spear of Mirage' did not mutate this tick.",
+    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
+    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
+    "MUTATED: 'Titanic Spear of the Glacier' evolved to generation 9.",
+    "STABLE: 'Stormcharged Rapier of Embers' did not mutate this tick."
   ],
   "created": 480,
   "avg_lifespan": 35.57021276595747,
