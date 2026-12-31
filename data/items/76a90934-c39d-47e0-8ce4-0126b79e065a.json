@@ -13,9 +13,9 @@
   "str_mod": 1.05,
   "dex_mod": 1.3,
   "rarity": 3.0,
-  "durability": 58.06624062518028,
+  "durability": 56.06624062518028,
   "max_durability": 164.6240625180289,
-  "volatility": 0.23000000000000032,
+  "volatility": 0.25000000000000033,
   "resilience": 0.8292481250360577,
   "worth": 100,
   "affinities": {

@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39407
+39432
 
 ## Oldest Item
 Searing Rapier of Iron
@@ -12,11 +12,11 @@ Searing Rapier of Iron
 - Active Items: 10
 - Average Rarity: 1.8
 - Average Volatility: 0.42
-- Average Durability: 62.28
+- Average Durability: 58.28
 
 ## Dominant Factions
+- STR: 0.4
 - Scarceness: 0.4
-- STR: 0.3
 - Stability: 0.3
 
 ## Extremes
@@ -24,9 +24,9 @@ Searing Rapier of Iron
 - Most Volatile Item: Glacial Spear of Eternity
 
 ## Recent Events
-- MUTATED: 'Glacial Spear of Eternity' evolved to generation 41.
-- MUTATED: 'Vampiric Spear of Carnage' evolved to generation 9.
-- STABLE: 'Blessed Blade of Eternity' did not mutate this tick.
+- MUTATED: 'Searing Rapier of Iron' evolved to generation 5.
+- MUTATED: 'Vampiric Spear of Carnage' evolved to generation 11.
+- MUTATED: 'Gilded Axe of Frost' evolved to generation 12.
 
 ## Lifecycle Stats
 - Items Created: 480
@@ -40,8 +40,8 @@ Searing Rapier of Iron
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39407
-- Successful Mutations: 16385
+- Mutations Attempted: 39432
+- Successful Mutations: 16399
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Searing Rapier of Iron
 
 ## Economy
 - Total Currency: 882900
-- Currency per Tick (avg): 22.4
+- Currency per Tick (avg): 22.39
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
