@@ -1,23 +1,23 @@
 {
-  "currency": 882900,
-  "tick": 39532,
+  "currency": 884700,
+  "tick": 39557,
   "mutation_stats": {
-    "attempted": 39532,
-    "success": 16436
+    "attempted": 39557,
+    "success": 16446
   },
   "recent_events": [
-    "MUTATED: 'Glacial Spear of Embers' evolved to generation 22.",
-    "STABLE: 'Gilded Axe of Frost' did not mutate this tick.",
-    "STABLE: 'Titanic Spear of the Glacier' did not mutate this tick.",
-    "STABLE: 'Stormcharged Rapier of Embers' did not mutate this tick.",
-    "STABLE: 'Searing Rapier of Iron' did not mutate this tick.",
-    "STABLE: 'Eldritch Spear of Mirage' did not mutate this tick.",
-    "STABLE: 'Gilded Axe of Frost' did not mutate this tick.",
-    "MUTATED: 'Eldritch Spear of Mirage' evolved to generation 19.",
+    "MUTATED: 'Titanic Spear of the Glacier' evolved to generation 15.",
+    "MUTATED: 'Gilded Axe of Frost' evolved to generation 14.",
+    "MUTATED: 'Gilded Axe of Frost' evolved to generation 15.",
     "STABLE: 'Blessed Blade of Eternity' did not mutate this tick.",
-    "MUTATED: 'Titanic Spear of the Glacier' evolved to generation 13."
+    "STABLE: 'Glacial Spear of Eternity' did not mutate this tick.",
+    "STABLE: 'Stormcharged Rapier of Embers' did not mutate this tick.",
+    "STABLE: 'Titanic Spear of the Glacier' did not mutate this tick.",
+    "STABLE: 'Titanic Spear of the Glacier' did not mutate this tick.",
+    "MUTATED: 'Stormcharged Rapier of Embers' evolved to generation 34.",
+    "REPLACED WITH: 'Mundane Focus of Stone' (3ba4287f-2b4f-405b-8f80-0a5f0f49c89a)"
   ],
-  "created": 480,
-  "avg_lifespan": 35.57021276595747,
-  "archived": 470
+  "created": 481,
+  "avg_lifespan": 35.566878980891744,
+  "archived": 471
 }

@@ -12686,5 +12686,32 @@
     "affinities": {
       "STR": 0.1
     }
+  },
+  {
+    "id": "cbbcdbc1-f5cb-48fd-8fdc-e73bf7ac4a5d",
+    "name": "Stormcharged Rapier of Embers",
+    "type": "Generic",
+    "generation": 34,
+    "damage": 28.0,
+    "damage_type": [
+      "Physical",
+      "Lightning",
+      "Piercing",
+      "Fire"
+    ],
+    "crit_damage": 3.3,
+    "crit_rate": 0.07,
+    "str_mod": 1.2000000000000002,
+    "dex_mod": 1.35,
+    "rarity": 1,
+    "durability": -0.5999999999999943,
+    "max_durability": 91.0,
+    "volatility": 0.55,
+    "resilience": 0.25000000000000006,
+    "worth": 1800,
+    "affinities": {
+      "DEX": 0.2,
+      "Stability": 0.2
+    }
   }
 ]

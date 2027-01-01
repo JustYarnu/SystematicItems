@@ -3,34 +3,34 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39532
+39557
 
 ## Oldest Item
-Searing Rapier of Iron
+Mundane Focus of Stone
 
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.9
-- Average Volatility: 0.48
-- Average Durability: 46.44
+- Average Volatility: 0.42
+- Average Durability: 52.17
 
 ## Dominant Factions
 - STR: 0.5
-- Stability: 0.4
 - Scarceness: 0.4
+- Order: 0.3
 
 ## Extremes
-- Most Stable Item: Blessed Blade of Eternity
+- Most Stable Item: Mundane Focus of Stone
 - Most Volatile Item: Glacial Spear of Eternity
 
 ## Recent Events
-- MUTATED: 'Eldritch Spear of Mirage' evolved to generation 19.
-- STABLE: 'Blessed Blade of Eternity' did not mutate this tick.
-- MUTATED: 'Titanic Spear of the Glacier' evolved to generation 13.
+- STABLE: 'Titanic Spear of the Glacier' did not mutate this tick.
+- MUTATED: 'Stormcharged Rapier of Embers' evolved to generation 34.
+- REPLACED WITH: 'Mundane Focus of Stone' (3ba4287f-2b4f-405b-8f80-0a5f0f49c89a)
 
 ## Lifecycle Stats
-- Items Created: 480
-- Items Archived: 470
+- Items Created: 481
+- Items Archived: 471
 - Avg Lifespan (ticks): 35.6
 
 ### Distribution chart
@@ -40,8 +40,8 @@ Searing Rapier of Iron
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39532
-- Successful Mutations: 16436
+- Mutations Attempted: 39557
+- Successful Mutations: 16446
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -56,8 +56,8 @@ Searing Rapier of Iron
 ![Rarity Dist](assets/rarity_dist.png)
 
 ## Economy
-- Total Currency: 882900
-- Currency per Tick (avg): 22.33
-- Recent Gains: 0
+- Total Currency: 884700
+- Currency per Tick (avg): 22.37
+- Recent Gains: 1800
 
 ![CPT](assets/cpt.png)

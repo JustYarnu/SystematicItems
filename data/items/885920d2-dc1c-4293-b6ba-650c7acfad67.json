@@ -2,7 +2,7 @@
   "id": "885920d2-dc1c-4293-b6ba-650c7acfad67",
   "name": "Titanic Spear of the Glacier",
   "type": "Polearm",
-  "generation": 13,
+  "generation": 15,
   "damage": 30.0,
   "damage_type": [
     "Physical",
@@ -14,9 +14,9 @@
   "str_mod": 1.4000000000000001,
   "dex_mod": 0.5000000000000001,
   "rarity": 1,
-  "durability": 74.45000000000002,
+  "durability": 64.95000000000002,
   "max_durability": 125.0,
-  "volatility": 0.3600000000000002,
+  "volatility": 0.24000000000000024,
   "resilience": 0.75,
   "worth": 100,
   "affinities": {
