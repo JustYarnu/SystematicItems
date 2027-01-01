@@ -2,7 +2,7 @@
   "id": "8b0033a8-9a8a-478b-95ac-d198c6f5d90d",
   "name": "Eldritch Spear of Mirage",
   "type": "Polearm",
-  "generation": 20,
+  "generation": 22,
   "damage": 18.0,
   "damage_type": [
     "Physical",
@@ -14,9 +14,9 @@
   "str_mod": 1.3000000000000003,
   "dex_mod": 1.15,
   "rarity": 2.5,
-  "durability": 45.63999999999997,
-  "max_durability": 125.0,
-  "volatility": 0.4760964047443681,
+  "durability": 37.80096404744366,
+  "max_durability": 129.0,
+  "volatility": 0.4960964047443681,
   "resilience": 0.8160964047443681,
   "worth": 100,
   "affinities": {

@@ -3,7 +3,7 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39557
+39582
 
 ## Oldest Item
 Mundane Focus of Stone
@@ -11,22 +11,22 @@ Mundane Focus of Stone
 ## Ecosystem Summary
 - Active Items: 10
 - Average Rarity: 1.9
-- Average Volatility: 0.42
-- Average Durability: 52.17
+- Average Volatility: 0.44
+- Average Durability: 48.51
 
 ## Dominant Factions
 - STR: 0.5
-- Scarceness: 0.4
-- Order: 0.3
+- Scarceness: 0.5
+- Chaos: 0.4
 
 ## Extremes
 - Most Stable Item: Mundane Focus of Stone
 - Most Volatile Item: Glacial Spear of Eternity
 
 ## Recent Events
-- STABLE: 'Titanic Spear of the Glacier' did not mutate this tick.
-- MUTATED: 'Stormcharged Rapier of Embers' evolved to generation 34.
-- REPLACED WITH: 'Mundane Focus of Stone' (3ba4287f-2b4f-405b-8f80-0a5f0f49c89a)
+- STABLE: 'Searing Rapier of Iron' did not mutate this tick.
+- MUTATED: 'Eldritch Spear of Mirage' evolved to generation 22.
+- MUTATED: 'Glacial Spear of Eternity' evolved to generation 47.
 
 ## Lifecycle Stats
 - Items Created: 481
@@ -40,8 +40,8 @@ Mundane Focus of Stone
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39557
-- Successful Mutations: 16446
+- Mutations Attempted: 39582
+- Successful Mutations: 16453
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Mundane Focus of Stone
 
 ## Economy
 - Total Currency: 884700
-- Currency per Tick (avg): 22.37
-- Recent Gains: 1800
+- Currency per Tick (avg): 22.35
+- Recent Gains: 0
 
 ![CPT](assets/cpt.png)
