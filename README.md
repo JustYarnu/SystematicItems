@@ -3,16 +3,16 @@ For the actual documentation, see [docs](docs/).
 # World state overview
 
 ## Latest Tick
-39607
+39632
 
 ## Oldest Item
 Mundane Focus of Stone
 
 ## Ecosystem Summary
 - Active Items: 10
-- Average Rarity: 2.0
-- Average Volatility: 0.44
-- Average Durability: 46.07
+- Average Rarity: 2.1
+- Average Volatility: 0.46
+- Average Durability: 43.28
 
 ## Dominant Factions
 - Scarceness: 0.7
@@ -24,9 +24,9 @@ Mundane Focus of Stone
 - Most Volatile Item: Glacial Spear of Eternity
 
 ## Recent Events
-- MUTATED: 'Blessed Blade of Eternity' evolved to generation 22.
+- STABLE: 'Blessed Blade of Eternity' did not mutate this tick.
+- STABLE: 'Searing Blade of Blight' did not mutate this tick.
 - STABLE: 'Searing Rapier of Iron' did not mutate this tick.
-- MUTATED: 'Blessed Blade of Eternity' evolved to generation 23.
 
 ## Lifecycle Stats
 - Items Created: 481
@@ -40,8 +40,8 @@ Mundane Focus of Stone
 ![Avg Lifespan](assets/avg_lifespan.png)
 
 ## Mutation Stats (Last Tick)
-- Mutations Attempted: 39607
-- Successful Mutations: 16465
+- Mutations Attempted: 39632
+- Successful Mutations: 16472
 - Failure Rate: 58.4%
 
 ![Fail Rate](assets/fail_rate.png)
@@ -57,7 +57,7 @@ Mundane Focus of Stone
 
 ## Economy
 - Total Currency: 884700
-- Currency per Tick (avg): 22.34
+- Currency per Tick (avg): 22.32
 - Recent Gains: 0
 
 ![CPT](assets/cpt.png)
