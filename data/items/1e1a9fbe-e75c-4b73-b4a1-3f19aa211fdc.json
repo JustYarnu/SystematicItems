@@ -2,7 +2,7 @@
   "id": "1e1a9fbe-e75c-4b73-b4a1-3f19aa211fdc",
   "name": "Searing Blade of Blight",
   "type": "Sword",
-  "generation": 15,
+  "generation": 16,
   "damage": 29.5,
   "damage_type": [
     "Physical",
@@ -15,13 +15,14 @@
   "str_mod": 1.1500000000000001,
   "dex_mod": 1.4500000000000002,
   "rarity": 2,
-  "durability": 49.0,
+  "durability": 46.0,
   "max_durability": 92.0,
-  "volatility": 0.46000000000000024,
+  "volatility": 0.47000000000000025,
   "resilience": 0.5,
   "worth": 100,
   "affinities": {
     "Stability": 0.1,
-    "Scarceness": 0.1
+    "Scarceness": 0.1,
+    "DEX": 0.1
   }
 }
